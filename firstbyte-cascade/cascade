@@ -1,0 +1,118 @@
+#!/bin/bash
+set -Eeuo pipefail
+d=/etc/firstbyte-cascade
+role=$(cat "$d/role")
+base=/opt/firstbyte-cascade
+awg=$base/awg
+go=$base/amneziawg-go
+wg=$base/wg
+ns=fbcascade
+wd=fcwan
+declare -A addr=([fb]=2a0c:5d00:3001::255:206 [de]=2a01:ecc0:40:1ac4::2)
+if [[ $role == fb ]]; then
+ dev=eth0; remote=de; port=51981; peerport=51982
+ ipn=(ip -n "$ns"); run=(ip netns exec "$ns")
+else
+ dev=ens3; remote=fb; port=51982; peerport=51981
+ ipn=(ip); run=()
+fi
+udp=( -i "$dev" -s "${addr[$remote]}" -d "${addr[$role]}" -p udp --sport "$peerport" --dport "$port" -m comment --comment fbcascade -j ACCEPT )
+fw4in=( -i "$wd" -m comment --comment fbcascade -j DROP )
+fw4out=( -i "$wd" -o ens3 -m comment --comment fbcascade -j ACCEPT )
+fw4ret=( -i ens3 -o "$wd" -m conntrack --ctstate ESTABLISHED,RELATED -m comment --comment fbcascade -j ACCEPT )
+deny='{ 0.0.0.0/8, 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.0.0.0/24, 192.168.0.0/16, 198.18.0.0/15, 224.0.0.0/3, 91.217.81.63, 144.31.89.80, 2.27.47.99, 194.87.239.48, 194.59.221.160 }'
+ensure() { local cli=$1 chain=$2; shift 2; "$cli" -w 4 -C "$chain" "$@" 2>/dev/null || "$cli" -w 4 -I "$chain" 1 "$@"; }
+remove() { local cli=$1 chain=$2; shift 2; "$cli" -w 4 -C "$chain" "$@" 2>/dev/null && "$cli" -w 4 -D "$chain" "$@" || :; }
+stop() {
+ if [[ $role == fb ]]; then
+  ip netns del "$ns" 2>/dev/null || :
+  ip link del fcwg 2>/dev/null || :
+  ip link del fcawg 2>/dev/null || :
+ else
+  remove ip6tables INPUT "${udp[@]}"
+  remove iptables INPUT "${fw4in[@]}"
+  remove iptables FORWARD "${fw4out[@]}"
+  remove iptables FORWARD "${fw4ret[@]}"
+  nft delete table inet fbcascade_exit 2>/dev/null || :
+ fi
+ ip link del "$wd" 2>/dev/null || :
+}
+rules() {
+ if [[ $role == fb ]]; then
+  "${run[@]}" nft -f - <<NFT
+destroy table inet fbcascade
+table inet fbcascade {
+ chain input { type filter hook input priority filter; policy drop; iifname "lo" accept; iifname "fcwan" ip daddr 10.214.12.2 ct state established,related accept; }
+ chain forward {
+  type filter hook forward priority filter; policy drop;
+  iifname { "fcwg", "fcawg" } ip daddr $deny drop
+  iifname "fcwg" oifname "$wd" ip saddr 10.214.10.0/24 accept
+  iifname "fcawg" oifname "$wd" ip saddr 10.214.11.0/24 accept
+  iifname "$wd" oifname "fcwg" ip daddr 10.214.10.0/24 ct state established,related accept
+  iifname "$wd" oifname "fcawg" ip daddr 10.214.11.0/24 ct state established,related accept
+ }
+ chain output { type filter hook output priority filter; policy drop; oifname { "lo", "$wd" } accept; }
+}
+NFT
+ else
+  { if nft list table inet fbcascade_exit >/dev/null 2>&1; then echo "delete table inet fbcascade_exit"; fi; cat <<NFT
+table inet fbcascade_exit {
+ chain input { type filter hook input priority -10; policy accept; iifname "$wd" drop; }
+ chain forward {
+  type filter hook forward priority -10; policy accept;
+  iifname "$wd" ip daddr $deny drop
+  iifname "$wd" oifname "ens3" ip saddr { 10.214.10.0/24, 10.214.11.0/24, 10.214.12.2 } accept
+  iifname "$wd" drop
+  oifname "$wd" iifname "ens3" ip daddr { 10.214.10.0/24, 10.214.11.0/24, 10.214.12.2 } ct state established,related accept
+  oifname "$wd" drop
+ }
+ chain postrouting { type nat hook postrouting priority srcnat - 5; policy accept; iifname "$wd" oifname "ens3" ip saddr { 10.214.10.0/24, 10.214.11.0/24, 10.214.12.2 } snat ip to 144.31.89.80; }
+}
+NFT
+  } | nft -f -
+  ensure ip6tables INPUT "${udp[@]}"
+  ensure iptables INPUT "${fw4in[@]}"
+  ensure iptables FORWARD "${fw4out[@]}"
+  ensure iptables FORWARD "${fw4ret[@]}"
+ fi
+}
+start() {
+ trap 'stop' EXIT
+ if [[ $role == fb ]]; then
+  ip netns add "$ns"
+  "${ipn[@]}" link set lo up
+  "${run[@]}" sysctl -qw net.ipv4.ip_forward=1 net.ipv6.conf.all.forwarding=0
+ fi
+ "$go" "$wd"
+ "$awg" setconf "$wd" "$d/wan.conf"
+ if [[ $role == fb ]]; then
+  ip link set "$wd" netns "$ns"
+  "$go" fcawg
+  "$awg" setconf fcawg "$d/awg.conf"
+  ip link set fcawg netns "$ns"
+  ip link add fcwg type wireguard
+  ip link set fcwg netns "$ns"
+  "${run[@]}" "$wg" setconf fcwg "$d/wg.conf"
+  for link in fcwg fcawg; do
+   [[ $link == fcwg ]] && sub=10 || sub=11
+   "${ipn[@]}" addr add "10.214.$sub.1/24" dev "$link"
+   "${ipn[@]}" link set "$link" mtu 1380 up
+   "${ipn[@]}" rule add iif "$link" lookup 146 priority "$((100+sub))"
+  done
+  "${ipn[@]}" addr add 10.214.12.2/30 dev "$wd"
+  rules
+  "${ipn[@]}" link set "$wd" mtu 1380 up
+  "${ipn[@]}" route add prohibit default metric 32766
+  "${ipn[@]}" route add prohibit default metric 32766 table 146
+  "${ipn[@]}" route add default dev "$wd" metric 10
+  "${ipn[@]}" route add default dev "$wd" metric 10 table 146
+ else
+  rules
+  ip addr add 10.214.12.1/30 dev "$wd"
+  ip link set "$wd" mtu 1380 up
+  ip route add 10.214.10.0/24 dev "$wd"
+  ip route add 10.214.11.0/24 dev "$wd"
+ fi
+ trap - EXIT
+}
+case "${1:-}" in start) start;; stop) stop;; rules) rules;; *) exit 2;; esac

@@ -1,0 +1,7 @@
+[Unit]
+Description=Audit FirstByte Germany cascade every minute
+[Timer]
+OnBootSec=45s
+OnUnitInactiveSec=60s
+[Install]
+WantedBy=timers.target

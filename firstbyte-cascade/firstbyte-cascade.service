@@ -1,0 +1,15 @@
+[Unit]
+Description=Isolated FirstByte Germany cascade
+Wants=network-online.target
+After=network-online.target nftables.service ufw.service
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/opt/firstbyte-cascade/cascade start
+ExecStop=/opt/firstbyte-cascade/cascade stop
+
+[Install]
+WantedBy=multi-user.target

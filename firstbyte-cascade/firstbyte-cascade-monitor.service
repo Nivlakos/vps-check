@@ -1,0 +1,5 @@
+[Unit]
+Description=Audit and recover isolated FirstByte Germany cascade
+[Service]
+Type=oneshot
+ExecStart=/opt/firstbyte-cascade/monitor

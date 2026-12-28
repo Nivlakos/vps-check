@@ -1,0 +1,92 @@
+#!/usr/bin/python3
+import argparse
+import fcntl
+import json
+import os
+from pathlib import Path
+import re
+import subprocess as sp
+import tempfile
+
+os.umask(0o077)
+root = Path('/etc/firstbyte-cascade')
+base = Path('/opt/firstbyte-cascade')
+data = root / 'clients'
+data.mkdir(mode=0o700, exist_ok=True)
+parser = argparse.ArgumentParser()
+parser.add_argument('protocol', choices=('wg', 'awg'))
+parser.add_argument('action', choices=('create', 'disable', 'enable', 'list', 'export', 'render'))
+parser.add_argument('name', nargs='*')
+args = parser.parse_args()
+protocol = args.protocol
+tool = str(base / protocol)
+iface = 'fc' + protocol
+control = ['ip', 'netns', 'exec', 'fbcascade', tool] if protocol == 'wg' else [tool]
+folder = data / protocol
+folder.mkdir(mode=0o700, exist_ok=True)
+subnet = '10.214.' + ('10' if protocol == 'wg' else '11')
+ipv6 = 'fd6d:41ce:214:' + ('10' if protocol == 'wg' else '11')
+port = 51820 if protocol == 'wg' else 51821
+settings = (root / 'params').read_text() if protocol == 'awg' else ''
+key = (root / (protocol + '.key')).read_text().strip()
+def run(cmd, value=None):
+    return sp.check_output(cmd, text=True, input=value).strip()
+def atomic(path, content):
+    with tempfile.NamedTemporaryFile(mode='w', dir=path.parent, delete=False) as f:
+        f.write(content)
+    os.replace(f.name, path)
+def render(peers):
+    config = '[Interface]\nPrivateKey = '+key+f'\nListenPort = {port}\n'+settings
+    for p in peers.values():
+        if p['enabled']:
+            config += f"\n[Peer]\nPublicKey = {p['pub']}\nAllowedIPs = {p['ip']}/32, {p['ip6']}/128\n"
+    atomic(root / (protocol + '.conf'), config)
+    live = sp.run(['ip','-n','fbcascade','link','show',iface],stdout=sp.DEVNULL,stderr=sp.DEVNULL).returncode == 0
+    if live:
+        run(control + ['syncconf', iface, str(root / (protocol + '.conf'))])
+with (folder/'.lock').open('a') as lock:
+    fcntl.flock(lock, fcntl.LOCK_EX)
+    db = folder/'peers.json'
+    peers = json.loads(db.read_text()) if db.exists() else {}
+    names = args.name
+    if args.action == 'list':
+        metrics = {}
+        for op in ('latest-handshakes','transfer'):
+            p = sp.run(control + ['show',iface,op],text=True,capture_output=True)
+            metrics[op] = {f[0]:f[1:] for l in p.stdout.splitlines() if (f:=l.split())} if p.returncode == 0 else {}
+        for name,p in peers.items():
+            hs = metrics['latest-handshakes'].get(p['pub'],['0'])[0]
+            rx,tx = metrics['transfer'].get(p['pub'],['0','0'])
+            print(name, protocol, p['ip'], p['ip6'], 'enabled' if p['enabled'] else 'disabled', hs, rx, tx, sep='\t')
+    elif args.action == 'render':
+        render(peers)
+    else:
+        if not names or len(set(names)) != len(names) or not all(re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,62}',n) for n in names):
+            parser.error('Supply distinct profile names')
+        if args.action == 'export':
+            for n in names:
+                if n not in peers: parser.error('Unknown profile')
+                print(folder/n/(n+'.conf'),folder/n/(n+'.png'))
+        elif args.action in ('disable','enable'):
+            for n in names:
+                if n not in peers: parser.error('Unknown profile')
+                peers[n]['enabled'] = args.action == 'enable'
+            atomic(db,json.dumps(peers,indent=2))
+            render(peers)
+        else:
+            if any(n in peers for n in names): parser.error('Profile already exists')
+            available = [i for i in range(2,255) if f'{subnet}.{i}' not in {p['ip'] for p in peers.values()}]
+            if len(available)<len(names): parser.error('Subnet exhausted')
+            server_pub = run([tool,'pubkey'],key+'\n')
+            for n,i in zip(names,available):
+                private = run([tool,'genkey'])
+                pub = run([tool,'pubkey'],private+'\n')
+                ip,ip6 = f'{subnet}.{i}', f'{ipv6}::{i:x}'
+                export = folder/n
+                export.mkdir(mode=0o700)
+                cfg = f'[Interface]\nPrivateKey = {private}\nAddress = {ip}/32, {ip6}/128\nDNS = 9.9.9.9, 149.112.112.112\nMTU = 1380\n'+settings+f'\n[Peer]\nPublicKey = {server_pub}\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 91.217.81.63:{port}\nPersistentKeepalive = 25\n'
+                atomic(export/(n+'.conf'),cfg)
+                sp.run(['qrencode','-l','M','-o',str(export/(n+'.png'))],input=cfg,text=True,check=True)
+                peers[n] = dict(ip=ip,ip6=ip6,pub=pub,enabled=True)
+            atomic(db,json.dumps(peers,indent=2))
+            render(peers)

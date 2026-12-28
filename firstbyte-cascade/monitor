@@ -1,0 +1,37 @@
+#!/bin/bash
+set -eu
+d=/etc/firstbyte-cascade
+role=$(cat "$d/role")
+state=/run/firstbyte-cascade-failures
+if ! systemctl is-active --quiet firstbyte-cascade; then
+ systemctl start firstbyte-cascade
+ exit
+fi
+status=0
+/opt/firstbyte-cascade/cascade rules || status=1
+/opt/firstbyte-cascade/awg show fcwan latest-handshakes |
+ awk -v now="$(date +%s)" '$2>0 && now-$2<180 {ok=1} END{exit !ok}' || status=1
+if [[ $role == fb ]]; then
+ ip -n fbcascade route show table 146 | grep -q '^prohibit default' || status=1
+ if ! ip netns exec fbcascade dig +tries=1 +time=2 @9.9.9.9 example.com A +short | grep -qE '^[0-9]+\.'; then
+  ip netns exec fbcascade dig +tries=1 +time=2 @149.112.112.112 example.com A +short | grep -qE '^[0-9]+\.' || status=1
+ fi
+ actual=$(ip netns exec fbcascade curl --noproxy '*' -4fsS --max-time 5 https://api.ipify.org ||
+          ip netns exec fbcascade curl --noproxy '*' -4fsS --max-time 5 https://icanhazip.com) || status=1
+ [[ $actual == 144.31.89.80 ]] || status=1
+else
+ ip -4 route show exact 10.214.10.0/24 | grep -q 'dev fcwan' || status=1
+ ip -4 route show exact 10.214.11.0/24 | grep -q 'dev fcwan' || status=1
+ nft list table inet fbcascade_exit | grep -q 'snat ip to 144.31.89.80' || status=1
+fi
+if (( status == 0 )); then rm -f "$state"; exit; fi
+n=0
+if [[ -f $state ]]; then read -r n < "$state"; fi
+n=$((n+1))
+echo "cascade health failure $n"
+if (( n >= 3 )); then
+ rm -f "$state"
+ systemctl restart firstbyte-cascade
+else
+ printf '%s\n' "$n" > "$state"
+fi
