@@ -1,0 +1,63 @@
+{
+  "site": "aeza",
+  "protocol": "wg",
+  "ip_version": 4,
+  "name": "vc18w4",
+  "ports": [
+    40371,
+    40372
+  ],
+  "start_utc": "2026-12-28T10:38:37Z",
+  "stages": {
+    "prepare": [
+      "qYhz9T5A1zAFQS/Tgg9EDnOYstX7ceeFvfFiCHhisVE=",
+      "iFAKIjpFrmMdhhp3Pi0uhUl8avbY/+vcTkmbQmO9N1E="
+    ],
+    "activate": [
+      "activated",
+      "activated"
+    ],
+    "ping_initial": [
+      "PING 10.77.129.2 (10.77.129.2) 56(84) bytes of data.\n64 bytes from 10.77.129.2: icmp_seq=1 ttl=64 time=21.9 ms\n64 bytes from 10.77.129.2: icmp_seq=2 ttl=64 time=22.2 ms\n64 bytes from 10.77.129.2: icmp_seq=3 ttl=64 time=21.7 ms\n64 bytes from 10.77.129.2: icmp_seq=4 ttl=64 time=21.9 ms\n64 bytes from 10.77.129.2: icmp_seq=5 ttl=64 time=22.0 ms\n64 bytes from 10.77.129.2: icmp_seq=6 ttl=64 time=22.2 ms\n64 bytes from 10.77.129.2: icmp_seq=7 ttl=64 time=29.7 ms\n64 bytes from 10.77.129.2: icmp_seq=8 ttl=64 time=21.9 ms\n64 bytes from 10.77.129.2: icmp_seq=9 ttl=64 time=21.7 ms\n64 bytes from 10.77.129.2: icmp_seq=10 ttl=64 time=21.9 ms\n\n--- 10.77.129.2 ping statistics ---\n10 packets transmitted, 10 received, 0% packet loss, time 2708ms\nrtt min/avg/max/mdev = 21.663/22.696/29.711/2.344 ms",
+      "PING 10.77.129.1 (10.77.129.1) 56(84) bytes of data.\n64 bytes from 10.77.129.1: icmp_seq=1 ttl=64 time=22.2 ms\n64 bytes from 10.77.129.1: icmp_seq=2 ttl=64 time=21.8 ms\n64 bytes from 10.77.129.1: icmp_seq=3 ttl=64 time=22.8 ms\n64 bytes from 10.77.129.1: icmp_seq=4 ttl=64 time=22.1 ms\n64 bytes from 10.77.129.1: icmp_seq=5 ttl=64 time=22.8 ms\n64 bytes from 10.77.129.1: icmp_seq=6 ttl=64 time=21.8 ms\n64 bytes from 10.77.129.1: icmp_seq=7 ttl=64 time=23.2 ms\n64 bytes from 10.77.129.1: icmp_seq=8 ttl=64 time=22.2 ms\n64 bytes from 10.77.129.1: icmp_seq=9 ttl=64 time=21.8 ms\n64 bytes from 10.77.129.1: icmp_seq=10 ttl=64 time=23.6 ms\n\n--- 10.77.129.1 ping statistics ---\n10 packets transmitted, 10 received, 0% packet loss, time 2708ms\nrtt min/avg/max/mdev = 21.782/22.432/23.574/0.598 ms"
+    ],
+    "handshake_initial": [
+      {
+        "raw": "iFAKIjpFrmMdhhp3Pi0uhUl8avbY/+vcTkmbQmO9N1E=\t1798454318\niFAKIjpFrmMdhhp3Pi0uhUl8avbY/+vcTkmbQmO9N1E=\t2716\t2740",
+        "epoch": 1798454318
+      },
+      {
+        "raw": "qYhz9T5A1zAFQS/Tgg9EDnOYstX7ceeFvfFiCHhisVE=\t1798454318\nqYhz9T5A1zAFQS/Tgg9EDnOYstX7ceeFvfFiCHhisVE=\t2740\t2864",
+        "epoch": 1798454318
+      }
+    ],
+    "ping_later": [
+      "PING 10.77.129.2 (10.77.129.2) 56(84) bytes of data.\n64 bytes from 10.77.129.2: icmp_seq=1 ttl=64 time=21.7 ms\n64 bytes from 10.77.129.2: icmp_seq=2 ttl=64 time=22.1 ms\n64 bytes from 10.77.129.2: icmp_seq=3 ttl=64 time=21.7 ms\n64 bytes from 10.77.129.2: icmp_seq=4 ttl=64 time=21.8 ms\n64 bytes from 10.77.129.2: icmp_seq=5 ttl=64 time=21.7 ms\n64 bytes from 10.77.129.2: icmp_seq=6 ttl=64 time=22.2 ms\n64 bytes from 10.77.129.2: icmp_seq=7 ttl=64 time=22.3 ms\n64 bytes from 10.77.129.2: icmp_seq=8 ttl=64 time=22.1 ms\n64 bytes from 10.77.129.2: icmp_seq=9 ttl=64 time=22.0 ms\n64 bytes from 10.77.129.2: icmp_seq=10 ttl=64 time=24.3 ms\n\n--- 10.77.129.2 ping statistics ---\n10 packets transmitted, 10 received, 0% packet loss, time 2707ms\nrtt min/avg/max/mdev = 21.658/22.184/24.348/0.751 ms",
+      "PING 10.77.129.1 (10.77.129.1) 56(84) bytes of data.\n64 bytes from 10.77.129.1: icmp_seq=1 ttl=64 time=21.8 ms\n64 bytes from 10.77.129.1: icmp_seq=2 ttl=64 time=21.6 ms\n64 bytes from 10.77.129.1: icmp_seq=3 ttl=64 time=22.1 ms\n64 bytes from 10.77.129.1: icmp_seq=4 ttl=64 time=22.4 ms\n64 bytes from 10.77.129.1: icmp_seq=5 ttl=64 time=22.0 ms\n64 bytes from 10.77.129.1: icmp_seq=6 ttl=64 time=21.9 ms\n64 bytes from 10.77.129.1: icmp_seq=7 ttl=64 time=21.8 ms\n64 bytes from 10.77.129.1: icmp_seq=8 ttl=64 time=21.8 ms\n64 bytes from 10.77.129.1: icmp_seq=9 ttl=64 time=22.1 ms\n64 bytes from 10.77.129.1: icmp_seq=10 ttl=64 time=21.9 ms\n\n--- 10.77.129.1 ping statistics ---\n10 packets transmitted, 10 received, 0% packet loss, time 2707ms\nrtt min/avg/max/mdev = 21.611/21.953/22.443/0.221 ms"
+    ],
+    "handshake_later": [
+      {
+        "raw": "iFAKIjpFrmMdhhp3Pi0uhUl8avbY/+vcTkmbQmO9N1E=\t1798454444\niFAKIjpFrmMdhhp3Pi0uhUl8avbY/+vcTkmbQmO9N1E=\t6040\t5512",
+        "epoch": 1798454444
+      },
+      {
+        "raw": "qYhz9T5A1zAFQS/Tgg9EDnOYstX7ceeFvfFiCHhisVE=\t1798454444\nqYhz9T5A1zAFQS/Tgg9EDnOYstX7ceeFvfFiCHhisVE=\t5512\t6188",
+        "epoch": 1798454444
+      }
+    ],
+    "tcp_client": "{\"mode\": \"client_S\", \"bytes\": 40898064, \"seconds\": 10.023, \"mbps\": 32.64, \"cpu_percent\": 6.66, \"tcp_retrans\": 1151}\n{\"mode\": \"client_R\", \"bytes\": 231259080, \"seconds\": 10.112, \"mbps\": 182.95, \"cpu_percent\": 72.31, \"tcp_retrans\": 0}",
+    "ping_under_load": "PING 10.77.129.2 (10.77.129.2) 56(84) bytes of data.\n64 bytes from 10.77.129.2: icmp_seq=1 ttl=64 time=21.9 ms\n64 bytes from 10.77.129.2: icmp_seq=2 ttl=64 time=21.9 ms\n64 bytes from 10.77.129.2: icmp_seq=3 ttl=64 time=21.5 ms\n64 bytes from 10.77.129.2: icmp_seq=4 ttl=64 time=23.4 ms\n64 bytes from 10.77.129.2: icmp_seq=5 ttl=64 time=21.7 ms\n64 bytes from 10.77.129.2: icmp_seq=6 ttl=64 time=21.9 ms\n64 bytes from 10.77.129.2: icmp_seq=7 ttl=64 time=21.6 ms\n64 bytes from 10.77.129.2: icmp_seq=8 ttl=64 time=21.5 ms\n64 bytes from 10.77.129.2: icmp_seq=9 ttl=64 time=24.3 ms\n64 bytes from 10.77.129.2: icmp_seq=10 ttl=64 time=21.5 ms\n64 bytes from 10.77.129.2: icmp_seq=11 ttl=64 time=21.6 ms\n64 bytes from 10.77.129.2: icmp_seq=12 ttl=64 time=21.7 ms\n64 bytes from 10.77.129.2: icmp_seq=13 ttl=64 time=23.4 ms\n64 bytes from 10.77.129.2: icmp_seq=14 ttl=64 time=25.1 ms\n64 bytes from 10.77.129.2: icmp_seq=15 ttl=64 time=24.1 ms\n64 bytes from 10.77.129.2: icmp_seq=16 ttl=64 time=25.1 ms\n64 bytes from 10.77.129.2: icmp_seq=17 ttl=64 time=28.4 ms\n64 bytes from 10.77.129.2: icmp_seq=18 ttl=64 time=27.3 ms\n64 bytes from 10.77.129.2: icmp_seq=19 ttl=64 time=27.0 ms\n64 bytes from 10.77.129.2: icmp_seq=20 ttl=64 time=25.5 ms\n\n--- 10.77.129.2 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 19028ms\nrtt min/avg/max/mdev = 21.456/23.518/28.446/2.168 ms",
+    "tcp_server": "Started vc18w4-test.service - /usr/bin/timeout 42 /usr/sbin/ip netns exec vc18w4 /usr/bin/python3 -B /run/vc18w4.server.py server 10.77.129.2 5309.\n{\"mode\": \"server_S\", \"bytes\": 40018260, \"seconds\": 11.001, \"mbps\": 29.1, \"cpu_percent\": 6.78, \"tcp_retrans\": 0}\n{\"mode\": \"server_R\", \"bytes\": 231259080, \"seconds\": 10.03, \"mbps\": 184.46, \"cpu_percent\": 16.08, \"tcp_retrans\": 4144}\nvc18w4-test.service: Deactivated successfully.",
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n185.221.196.20 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 \n    cache",
+      "91.217.81.63 via 10.0.0.1 dev enp0s3 src 185.221.196.20 uid 0 \n    cache"
+    ]
+  },
+  "status": "success",
+  "repeat_handshake": true,
+  "end_utc": "2026-12-28T10:41:14Z"
+}

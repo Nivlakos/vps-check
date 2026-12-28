@@ -1,0 +1,29 @@
+{
+  "site": "aeza",
+  "protocol": "awg",
+  "ip_version": 4,
+  "name": "vc09a4",
+  "port": 52219,
+  "start_utc": "2026-12-28T10:27:37Z",
+  "stages": {
+    "prepare": [
+      "LuExGVIBFe7zvCFbAach1E9Ak7+JRekiE38DqNh2YhY=",
+      {
+        "error": "100.86.209.99 exit=1 bash: line 12: W: unbound variable "
+      }
+    ],
+    "cleanup": [
+      "cleaned",
+      {
+        "error": "100.86.209.99 exit=127 bash: /run/vc09a4.clean: No such file or directory "
+      }
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n185.221.196.20 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 \n    cache",
+      "91.217.81.63 via 10.0.0.1 dev enp0s3 src 185.221.196.20 uid 0 \n    cache"
+    ]
+  },
+  "status": "failed",
+  "error": "prepare failed",
+  "end_utc": "2026-12-28T10:27:45Z"
+}

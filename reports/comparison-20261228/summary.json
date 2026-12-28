@@ -1,0 +1,424 @@
+[
+  {
+    "site": "finland",
+    "protocol": "wg",
+    "ip_version": 4,
+    "source_file": "02-finland-wg-ipv4.json",
+    "status": "success",
+    "duration_sec": 157,
+    "initial_handshake": true,
+    "repeat_handshake": true,
+    "ping": {
+      "sent": 10,
+      "received": 10,
+      "loss_percent": 0.0,
+      "rtt_avg_ms": 17.734,
+      "rtt_max_ms": 20.108
+    },
+    "ping_under_load": null,
+    "speed_firstbyte_to_site_mbps": 57.4,
+    "speed_site_to_firstbyte_mbps": 127.0,
+    "sender_firstbyte_mbps": 58.86,
+    "tcp_retrans_firstbyte_to_site": 47,
+    "tcp_retrans_site_to_firstbyte": 8731,
+    "cpu_firstbyte_peak_percent": 51.75,
+    "cpu_site_peak_percent": 37.99,
+    "error": null,
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": null
+  },
+  {
+    "site": "finland",
+    "protocol": "wg",
+    "ip_version": 6,
+    "source_file": "05-finland-wg-ipv6.json",
+    "status": "failed",
+    "duration_sec": 132,
+    "initial_handshake": true,
+    "repeat_handshake": false,
+    "ping": {
+      "sent": 10,
+      "received": 0,
+      "loss_percent": 100.0
+    },
+    "ping_under_load": null,
+    "speed_firstbyte_to_site_mbps": null,
+    "speed_site_to_firstbyte_mbps": null,
+    "sender_firstbyte_mbps": null,
+    "tcp_retrans_firstbyte_to_site": null,
+    "tcp_retrans_site_to_firstbyte": null,
+    "cpu_firstbyte_peak_percent": null,
+    "cpu_site_peak_percent": null,
+    "error": "later tunnel check failed",
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": null
+  },
+  {
+    "site": "finland",
+    "protocol": "awg",
+    "ip_version": 4,
+    "source_file": "22-finland-awg-ipv4.json",
+    "status": "success",
+    "duration_sec": 157,
+    "initial_handshake": true,
+    "repeat_handshake": true,
+    "ping": {
+      "sent": 10,
+      "received": 10,
+      "loss_percent": 0.0,
+      "rtt_avg_ms": 16.817,
+      "rtt_max_ms": 19.338
+    },
+    "ping_under_load": {
+      "sent": 20,
+      "received": 20,
+      "loss_percent": 0.0,
+      "rtt_avg_ms": 18.163,
+      "rtt_max_ms": 24.904
+    },
+    "speed_firstbyte_to_site_mbps": 82.49,
+    "speed_site_to_firstbyte_mbps": 125.81,
+    "sender_firstbyte_mbps": 83.2,
+    "tcp_retrans_firstbyte_to_site": 82,
+    "tcp_retrans_site_to_firstbyte": 9651,
+    "cpu_firstbyte_peak_percent": 73.17,
+    "cpu_site_peak_percent": 74.9,
+    "error": null,
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n2.27.47.99 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 \n    cache",
+      "cxfilive43 (id: 0)\n91.217.81.63 via 100.64.0.1 dev ens3 src 2.27.47.99 uid 0 \n    cache"
+    ]
+  },
+  {
+    "site": "finland",
+    "protocol": "awg",
+    "ip_version": 6,
+    "source_file": "15-finland-awg-ipv6.json",
+    "status": "success",
+    "duration_sec": 157,
+    "initial_handshake": true,
+    "repeat_handshake": true,
+    "ping": {
+      "sent": 10,
+      "received": 10,
+      "loss_percent": 0.0,
+      "rtt_avg_ms": 54.383,
+      "rtt_max_ms": 57.694
+    },
+    "ping_under_load": {
+      "sent": 20,
+      "received": 19,
+      "loss_percent": 5.0,
+      "rtt_avg_ms": 55.871,
+      "rtt_max_ms": 67.951
+    },
+    "speed_firstbyte_to_site_mbps": 42.84,
+    "speed_site_to_firstbyte_mbps": 115.51,
+    "sender_firstbyte_mbps": 44.23,
+    "tcp_retrans_firstbyte_to_site": 255,
+    "tcp_retrans_site_to_firstbyte": 12481,
+    "cpu_firstbyte_peak_percent": 70.65,
+    "cpu_site_peak_percent": 50.2,
+    "error": null,
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n2a01:ecc0:1002:a00::2 from :: via 2a0c:5d00:3001::1 dev eth0 src 2a0c:5d00:3001::255:206 metric 1024 pref medium",
+      "cxfilive43 (id: 0)\n2a0c:5d00:3001::255:206 from :: via 2a01:ecc0:1002:a00::1 dev ens3 src 2a01:ecc0:1002:a00::2 metric 1024 pref medium"
+    ]
+  },
+  {
+    "site": "germany",
+    "protocol": "wg",
+    "ip_version": 4,
+    "source_file": "19-germany-wg-ipv4.json",
+    "status": "failed",
+    "duration_sec": 17,
+    "initial_handshake": false,
+    "repeat_handshake": false,
+    "ping": {
+      "sent": 10,
+      "received": 0,
+      "loss_percent": 100.0
+    },
+    "ping_under_load": null,
+    "speed_firstbyte_to_site_mbps": null,
+    "speed_site_to_firstbyte_mbps": null,
+    "sender_firstbyte_mbps": null,
+    "tcp_retrans_firstbyte_to_site": null,
+    "tcp_retrans_site_to_firstbyte": null,
+    "cpu_firstbyte_peak_percent": null,
+    "cpu_site_peak_percent": null,
+    "error": "handshake or ping failed",
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n144.31.89.80 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 \n    cache",
+      "91.217.81.63 via 100.64.0.1 dev ens3 src 144.31.89.80 uid 0 \n    cache"
+    ]
+  },
+  {
+    "site": "germany",
+    "protocol": "wg",
+    "ip_version": 6,
+    "source_file": "04-germany-wg-ipv6.json",
+    "status": "failed",
+    "duration_sec": 132,
+    "initial_handshake": true,
+    "repeat_handshake": false,
+    "ping": {
+      "sent": 10,
+      "received": 0,
+      "loss_percent": 100.0
+    },
+    "ping_under_load": null,
+    "speed_firstbyte_to_site_mbps": null,
+    "speed_site_to_firstbyte_mbps": null,
+    "sender_firstbyte_mbps": null,
+    "tcp_retrans_firstbyte_to_site": null,
+    "tcp_retrans_site_to_firstbyte": null,
+    "cpu_firstbyte_peak_percent": null,
+    "cpu_site_peak_percent": null,
+    "error": "later tunnel check failed",
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": null
+  },
+  {
+    "site": "germany",
+    "protocol": "awg",
+    "ip_version": 4,
+    "source_file": "21-germany-awg-ipv4.json",
+    "status": "failed",
+    "duration_sec": 15,
+    "initial_handshake": false,
+    "repeat_handshake": false,
+    "ping": {
+      "sent": 10,
+      "received": 0,
+      "loss_percent": 100.0
+    },
+    "ping_under_load": null,
+    "speed_firstbyte_to_site_mbps": null,
+    "speed_site_to_firstbyte_mbps": null,
+    "sender_firstbyte_mbps": null,
+    "tcp_retrans_firstbyte_to_site": null,
+    "tcp_retrans_site_to_firstbyte": null,
+    "cpu_firstbyte_peak_percent": null,
+    "cpu_site_peak_percent": null,
+    "error": "handshake or ping failed",
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n144.31.89.80 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 \n    cache",
+      "91.217.81.63 via 100.64.0.1 dev ens3 src 144.31.89.80 uid 0 \n    cache"
+    ]
+  },
+  {
+    "site": "germany",
+    "protocol": "awg",
+    "ip_version": 6,
+    "source_file": "16-germany-awg-ipv6.json",
+    "status": "success",
+    "duration_sec": 157,
+    "initial_handshake": true,
+    "repeat_handshake": true,
+    "ping": {
+      "sent": 10,
+      "received": 10,
+      "loss_percent": 0.0,
+      "rtt_avg_ms": 52.152,
+      "rtt_max_ms": 52.519
+    },
+    "ping_under_load": {
+      "sent": 20,
+      "received": 19,
+      "loss_percent": 5.0,
+      "rtt_avg_ms": 52.916,
+      "rtt_max_ms": 59.007
+    },
+    "speed_firstbyte_to_site_mbps": 97.35,
+    "speed_site_to_firstbyte_mbps": 116.68,
+    "sender_firstbyte_mbps": 98.93,
+    "tcp_retrans_firstbyte_to_site": 308,
+    "tcp_retrans_site_to_firstbyte": 13326,
+    "cpu_firstbyte_peak_percent": 68.22,
+    "cpu_site_peak_percent": 68.56,
+    "error": null,
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n2a01:ecc0:40:1ac4::2 from :: via 2a0c:5d00:3001::1 dev eth0 src 2a0c:5d00:3001::255:206 metric 1024 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a01:ecc0:40:1ac4::1 dev ens3 src 2a01:ecc0:40:1ac4::2 metric 1024 pref medium"
+    ]
+  },
+  {
+    "site": "aeza",
+    "protocol": "wg",
+    "ip_version": 4,
+    "source_file": "23-aeza-wg-ipv4.json",
+    "status": "success",
+    "duration_sec": 159,
+    "initial_handshake": true,
+    "repeat_handshake": true,
+    "ping": {
+      "sent": 10,
+      "received": 10,
+      "loss_percent": 0.0,
+      "rtt_avg_ms": 22.03,
+      "rtt_max_ms": 22.932
+    },
+    "ping_under_load": {
+      "sent": 20,
+      "received": 17,
+      "loss_percent": 15.0,
+      "rtt_avg_ms": 22.671,
+      "rtt_max_ms": 26.235
+    },
+    "speed_firstbyte_to_site_mbps": 104.6,
+    "speed_site_to_firstbyte_mbps": 182.84,
+    "sender_firstbyte_mbps": 107.7,
+    "tcp_retrans_firstbyte_to_site": 899,
+    "tcp_retrans_site_to_firstbyte": 4695,
+    "cpu_firstbyte_peak_percent": 70.91,
+    "cpu_site_peak_percent": 20.2,
+    "error": null,
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n185.221.196.20 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 \n    cache",
+      "91.217.81.63 via 10.0.0.1 dev enp0s3 src 185.221.196.20 uid 0 \n    cache"
+    ]
+  },
+  {
+    "site": "aeza",
+    "protocol": "wg",
+    "ip_version": 6,
+    "source_file": "06-aeza-wg-ipv6.json",
+    "status": "failed",
+    "duration_sec": 133,
+    "initial_handshake": true,
+    "repeat_handshake": false,
+    "ping": {
+      "sent": 10,
+      "received": 0,
+      "loss_percent": 100.0
+    },
+    "ping_under_load": null,
+    "speed_firstbyte_to_site_mbps": null,
+    "speed_site_to_firstbyte_mbps": null,
+    "sender_firstbyte_mbps": null,
+    "tcp_retrans_firstbyte_to_site": null,
+    "tcp_retrans_site_to_firstbyte": null,
+    "cpu_firstbyte_peak_percent": null,
+    "cpu_site_peak_percent": null,
+    "error": "later tunnel check failed",
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": null
+  },
+  {
+    "site": "aeza",
+    "protocol": "awg",
+    "ip_version": 4,
+    "source_file": "20-aeza-awg-ipv4.json",
+    "status": "success",
+    "duration_sec": 163,
+    "initial_handshake": true,
+    "repeat_handshake": true,
+    "ping": {
+      "sent": 10,
+      "received": 10,
+      "loss_percent": 0.0,
+      "rtt_avg_ms": 22.406,
+      "rtt_max_ms": 22.878
+    },
+    "ping_under_load": {
+      "sent": 20,
+      "received": 20,
+      "loss_percent": 0.0,
+      "rtt_avg_ms": 25.664,
+      "rtt_max_ms": 31.09
+    },
+    "speed_firstbyte_to_site_mbps": 57.37,
+    "speed_site_to_firstbyte_mbps": 179.76,
+    "sender_firstbyte_mbps": 60.06,
+    "tcp_retrans_firstbyte_to_site": 3596,
+    "tcp_retrans_site_to_firstbyte": 7945,
+    "cpu_firstbyte_peak_percent": 93.81,
+    "cpu_site_peak_percent": 32.58,
+    "error": null,
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n185.221.196.20 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 \n    cache",
+      "91.217.81.63 via 10.0.0.1 dev enp0s3 src 185.221.196.20 uid 0 \n    cache"
+    ]
+  },
+  {
+    "site": "aeza",
+    "protocol": "awg",
+    "ip_version": 6,
+    "source_file": "17-aeza-awg-ipv6.json",
+    "status": "success",
+    "duration_sec": 166,
+    "initial_handshake": true,
+    "repeat_handshake": true,
+    "ping": {
+      "sent": 10,
+      "received": 10,
+      "loss_percent": 0.0,
+      "rtt_avg_ms": 42.604,
+      "rtt_max_ms": 44.641
+    },
+    "ping_under_load": {
+      "sent": 20,
+      "received": 20,
+      "loss_percent": 0.0,
+      "rtt_avg_ms": 44.179,
+      "rtt_max_ms": 49.275
+    },
+    "speed_firstbyte_to_site_mbps": 62.55,
+    "speed_site_to_firstbyte_mbps": 171.74,
+    "sender_firstbyte_mbps": 65.53,
+    "tcp_retrans_firstbyte_to_site": 1179,
+    "tcp_retrans_site_to_firstbyte": 7090,
+    "cpu_firstbyte_peak_percent": 91.78,
+    "cpu_site_peak_percent": 35.22,
+    "error": null,
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n2a0b:4140:364a::2 from :: via 2a0c:5d00:3001::1 dev eth0 src 2a0c:5d00:3001::255:206 metric 1024 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 pref medium"
+    ]
+  }
+]

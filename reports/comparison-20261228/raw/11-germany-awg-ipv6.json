@@ -1,0 +1,31 @@
+{
+  "site": "germany",
+  "protocol": "awg",
+  "ip_version": 6,
+  "name": "vc11a6",
+  "port": 52221,
+  "start_utc": "2026-12-28T10:27:48Z",
+  "stages": {
+    "prepare": [
+      "n/RSFZX2o0OHtPRjQVX30fRLjZAbAAYd+RzDXcV56kY=",
+      "ceRxOqMH8bqj/snVbQ4/fzCKWl74ShyHSt3EGN87s20="
+    ],
+    "activate": [
+      "activated",
+      {
+        "error": "100.89.19.118 exit=1 Running as unit: vc11a6-daemon.service\nUnable to modify interface: Protocol not supported "
+      }
+    ],
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n2a01:ecc0:40:1ac4::2 from :: via 2a0c:5d00:3001::1 dev eth0 src 2a0c:5d00:3001::255:206 metric 1024 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a01:ecc0:40:1ac4::1 dev ens3 src 2a01:ecc0:40:1ac4::2 metric 1024 pref medium"
+    ]
+  },
+  "status": "failed",
+  "error": "activation failed",
+  "end_utc": "2026-12-28T10:27:50Z"
+}

@@ -1,0 +1,37 @@
+UTC 2026-12-28T13:07:56Z
+vm5057611.firstbyte.club
+global6 eth0: 2a0c:5d00:3001::255:206/48
+enabled_units
+fail2ban.service                enabled enabled
+firstbyte-cascade.service       enabled enabled
+ssh.service                     enabled enabled
+sshd-keygen.service             enabled enabled
+tailscaled.service              enabled enabled
+dpkg-db-backup.timer            enabled enabled
+firstbyte-cascade-monitor.timer enabled enabled
+root_vpn
+namespace fbcascade
+default dev fcwan scope link metric 10
+prohibit default metric 32766
+10.214.10.0/24 dev fcwg proto kernel scope link src 10.214.10.1
+10.214.11.0/24 dev fcawg proto kernel scope link src 10.214.11.1
+10.214.12.0/30 dev fcwan proto kernel scope link src 10.214.12.2
+/opt/firstbyte-cascade/wg fcwg port=51820
+peers=20
+addr inet 10.214.10.1/24
+/opt/firstbyte-cascade/awg fcawg port=51821
+peers=20
+addr inet 10.214.11.1/24
+addr inet6 fe80::60dd:bdff:7977:831e/64
+/opt/firstbyte-cascade/awg fcwan port=51981
+peers=1
+addr inet 10.214.12.2/30
+addr inet6 fe80::c97e:8f25:9c1b:1f74/64
+rules
+0:	from all lookup local
+32766:	from all lookup main
+32767:	from all lookup default
+0:	from all lookup local
+32766:	from all lookup main
+nat_count=4
+config_dirs

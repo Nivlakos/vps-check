@@ -1,0 +1,31 @@
+{
+  "site": "germany",
+  "protocol": "awg",
+  "ip_version": 4,
+  "name": "vc08a4",
+  "port": 52218,
+  "start_utc": "2026-12-28T10:27:34Z",
+  "stages": {
+    "prepare": [
+      "pD8E05P3sNjQDyzJvO2Xy6JZXND8t3L0xCe/z2z7R1g=",
+      "9Cn58bRhaPNqp8oFarOeWR5hGnt9TNr2yV/F03e6XQg="
+    ],
+    "activate": [
+      "activated",
+      {
+        "error": "100.89.19.118 exit=1 Running as unit: vc08a4-daemon.service\nUnable to modify interface: Protocol not supported "
+      }
+    ],
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n144.31.89.80 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 \n    cache",
+      "91.217.81.63 via 100.64.0.1 dev ens3 src 144.31.89.80 uid 0 \n    cache"
+    ]
+  },
+  "status": "failed",
+  "error": "activation failed",
+  "end_utc": "2026-12-28T10:27:37Z"
+}

@@ -1,0 +1,52 @@
+{
+  "site": "germany",
+  "protocol": "awg",
+  "ip_version": 4,
+  "name": "vc21a4",
+  "ports": [
+    40371,
+    40372
+  ],
+  "start_utc": "2026-12-28T10:44:25Z",
+  "stages": {
+    "prepare": [
+      "iGTJrr8e2RmV+cBgDXULmugeyrYFycPWSvfF8zC6hgM=",
+      "xrcinEjd1lkpP2MCi8/d4grunTg5cFuI+BF8l5DDPm8="
+    ],
+    "activate": [
+      "activated",
+      "activated"
+    ],
+    "ping_initial": [
+      {
+        "error": "100.98.244.0 exit=1  PING 10.77.129.2 (10.77.129.2) 56(84) bytes of data.\n\n--- 10.77.129.2 ping statistics ---\n10 packets transmitted, 0 received, 100% packet loss, time 2891ms"
+      },
+      {
+        "error": "100.89.19.118 exit=1  PING 10.77.129.1 (10.77.129.1) 56(84) bytes of data.\n\n--- 10.77.129.1 ping statistics ---\n10 packets transmitted, 0 received, 100% packet loss, time 2881ms"
+      }
+    ],
+    "handshake_initial": [
+      {
+        "raw": "xrcinEjd1lkpP2MCi8/d4grunTg5cFuI+BF8l5DDPm8=\t0\nxrcinEjd1lkpP2MCi8/d4grunTg5cFuI+BF8l5DDPm8=\t296\t700",
+        "epoch": 0
+      },
+      {
+        "raw": "iGTJrr8e2RmV+cBgDXULmugeyrYFycPWSvfF8zC6hgM=\t0\niGTJrr8e2RmV+cBgDXULmugeyrYFycPWSvfF8zC6hgM=\t0\t1219",
+        "epoch": 0
+      }
+    ],
+    "firewall_test_rule": "0        0 ACCEPT     17   --  ens3   *       91.217.81.63         144.31.89.80         udp spt:40371 dpt:40372 /* vc21a4 */",
+    "packet_capture": "Started vc21a4-capture.service - /usr/bin/timeout 10 /usr/bin/tcpdump -n -i ens3 -c 15 udp and port 40372 and host 91.217.81.63.\ntcpdump: verbose output suppressed, use -v[v]... for full protocol decode\nlistening on ens3, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n11:44:31.666413 IP 144.31.89.80.40372 > 91.217.81.63.40371: UDP, length 89\n11:44:31.666430 IP 144.31.89.80.40372 > 91.217.81.63.40371: UDP, length 70\n11:44:31.666433 IP 144.31.89.80.40372 > 91.217.81.63.40371: UDP, length 71\n11:44:31.666436 IP 144.31.89.80.40372 > 91.217.81.63.40371: UDP, length 44\n11:44:31.666440 IP 144.31.89.80.40372 > 91.217.81.63.40371: UDP, length 181\n5 packets captured\n11 packets received by filter\n0 packets dropped by kernel\nvc21a4-capture.service: Main process exited, code=exited, status=124/n/a\nvc21a4-capture.service: Failed with result 'exit-code'.",
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n144.31.89.80 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 \n    cache",
+      "91.217.81.63 via 100.64.0.1 dev ens3 src 144.31.89.80 uid 0 \n    cache"
+    ]
+  },
+  "status": "failed",
+  "error": "handshake or ping failed",
+  "end_utc": "2026-12-28T10:44:40Z"
+}

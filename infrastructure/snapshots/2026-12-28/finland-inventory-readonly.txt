@@ -1,0 +1,67 @@
+UTC 2026-12-28T13:07:58Z
+vm1440877.hosted-by.u1host.com
+0
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+6.1.0-45-amd64
+1
+               total        used        free      shared  buff/cache   available
+Mem:             960         305          97           2         708         655
+Swap:              0           0           0
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2       9.9G  2.4G  7.0G  25% /
+lo               UNKNOWN        127.0.0.1/8
+ens3             UP             2.27.47.99/32
+tailscale0       UNKNOWN        100.80.194.117/32
+cxeg43@if2       UP             10.253.224.1/30
+wg-direct        UNKNOWN        10.70.0.1/24
+awg-direct       UNKNOWN        10.71.0.1/24
+2: ens3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP qlen 1000
+    inet6 2a01:ecc0:1002:a00::2/56 scope global
+       valid_lft forever preferred_lft forever
+4: tailscale0: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1280 state UNKNOWN qlen 500
+    inet6 fd7a:115c:a1e0::cc32:c277/128 scope global
+       valid_lft forever preferred_lft forever
+28: wg-direct: <POINTOPOINT,NOARP,UP,LOWER_UP> mtu 1280 state UNKNOWN qlen 1000
+    inet6 fd9d:975f:8a2e:70::1/64 scope global
+       valid_lft forever preferred_lft forever
+47: awg-direct: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1280 state UNKNOWN qlen 500
+    inet6 fd9d:975f:8a2e:71::1/64 scope global nodad
+       valid_lft forever preferred_lft forever
+default via 100.64.0.1 dev ens3 onlink
+default via 2a01:ecc0:1002:a00::1 dev ens3 metric 1024 onlink pref medium
+cxfilive43 (id: 0)
+ssh active
+ssh enabled=enabled
+tailscaled active
+tailscaled enabled=enabled
+wg-quick@wg0 inactive
+wg-quick@wg0 enabled=disabled
+wg-quick@wg-direct inactive
+wg-quick@wg-direct enabled=disabled
+tool=/usr/bin/wg
+vpn=wg-direct peers=8
+wg-direct        UNKNOWN        10.70.0.1/24 fd9d:975f:8a2e:70::1/64
+tool=/opt/u1host-awg/bin/awg
+vpn=awg-direct peers=8
+awg-direct       UNKNOWN        10.71.0.1/24 fd9d:975f:8a2e:71::1/64 fe80::384e:e929:5901:a631/64
+namespace=cxfilive43
+lo               UNKNOWN        127.0.0.1/8 ::1/128
+cxegn43@if27     UP             10.253.224.2/30 fe80::a4e9:5aff:fe73:306d/64
+cxfilivewg43     UNKNOWN        10.253.225.2/32
+dns=1.1.1.1,8.8.8.8,2001:4860:4860::8888,2606:4700:4700::1111
+iptables_input=1
+nft_rules=162
+fail2ban=active
+automation=Mon 2026-12-28 15:08:06 EET 8s left       Mon 2026-12-28 15:07:46 EET 11s ago       u1host-awg-direct-reconcile.timer u1host-awg-direct-reconcile.service
+Tue 2026-12-29 00:00:00 EET 8h left       Mon 2026-12-28 00:00:03 EET 15h ago       dpkg-db-backup.timer              dpkg-db-backup.service
+config_dirs=/etc/wireguard directory drwx------
+/opt/u1host-awg directory drwx------
+/srv/vps-check.git directory drwx------
+/var/backups directory drwxr-xr-x

@@ -1,0 +1,23 @@
+UTC 2026-12-28T13:07:54Z
+ruvds-lkn93
+chrony.service enabled=enabled
+codex-fi-live43.service enabled=enabled
+cron.service enabled=enabled
+dbus.service enabled=static
+dnsmasq.service enabled=enabled
+fail2ban.service enabled=enabled
+getty@tty1.service enabled=enabled
+getty@tty2.service enabled=disabled
+getty@tty3.service enabled=disabled
+getty@tty4.service enabled=disabled
+getty@tty5.service enabled=disabled
+getty@tty6.service enabled=disabled
+hv-kvp-daemon.service enabled=disabled
+hv-vss-daemon.service enabled=disabled
+ssh.service enabled=enabled
+systemd-journald.service enabled=static
+systemd-logind.service enabled=static
+systemd-udevd.service enabled=static
+tailscaled.service enabled=enabled
+user@0.service enabled=static
+vpsguard.service enabled=disabled

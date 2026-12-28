@@ -1,0 +1,24 @@
+UTC 2026-12-28T13:08:04Z
+raw-plum.ptr.network
+global6 enp0s3: 2a0b:4140:364a::2/48
+enabled_units
+fail2ban.service          enabled enabled
+ssh.service               enabled enabled
+tailscaled.service        enabled enabled
+dpkg-db-backup.timer      enabled enabled
+root_vpn
+/usr/bin/wg wg0 port=51820
+peers=18
+addr inet 10.8.0.1/24
+/usr/bin/wg wg-rus port=51821
+peers=1
+addr inet 10.20.0.1/30
+rules
+0:	from all lookup local
+32766:	from all lookup main
+32767:	from all lookup default
+0:	from all lookup local
+32766:	from all lookup main
+nat_count=6
+config_dirs
+/etc/wireguard/clients

@@ -1,0 +1,31 @@
+{
+  "site": "finland",
+  "protocol": "awg",
+  "ip_version": 6,
+  "name": "vc10a6",
+  "port": 52220,
+  "start_utc": "2026-12-28T10:27:45Z",
+  "stages": {
+    "prepare": [
+      "9Jr/leLOHlZfSZlklL3XxJrH/xhpEqAyUc1sZEuo4iw=",
+      "sWJ8MfFTtMCW64Beh6f8typ0M4O/ymcUMn+knSVj9BA="
+    ],
+    "activate": [
+      "activated",
+      {
+        "error": "100.80.194.117 exit=1 Running as unit: vc10a6-daemon.service\nUnable to modify interface: Protocol not supported "
+      }
+    ],
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n2a01:ecc0:1002:a00::2 from :: via 2a0c:5d00:3001::1 dev eth0 src 2a0c:5d00:3001::255:206 metric 1024 pref medium",
+      "cxfilive43 (id: 0)\n2a0c:5d00:3001::255:206 from :: via 2a01:ecc0:1002:a00::1 dev ens3 src 2a01:ecc0:1002:a00::2 metric 1024 pref medium"
+    ]
+  },
+  "status": "failed",
+  "error": "activation failed",
+  "end_utc": "2026-12-28T10:27:48Z"
+}

@@ -1,0 +1,51 @@
+UTC 2026-12-28T13:07:59Z
+vm1440877.hosted-by.u1host.com
+global6 ens3: 2a01:ecc0:1002:a00::2/56
+global6 tailscale0: fd7a:115c:a1e0::cc32:c277/128
+global6 wg-direct: fd9d:975f:8a2e:70::1/64
+global6 awg-direct: fd9d:975f:8a2e:71::1/64
+enabled_units
+fail2ban.service                  enabled enabled
+ssh.service                       enabled enabled
+tailscaled.service                enabled enabled
+u1host-awg-direct.service         enabled enabled
+dpkg-db-backup.timer              enabled enabled
+u1host-awg-direct-reconcile.timer enabled enabled
+root_vpn
+/usr/bin/wg wg-direct port=49283
+peers=8
+addr inet 10.70.0.1/24
+addr inet6 fd9d:975f:8a2e:70::1/64
+/opt/u1host-awg/bin/awg awg-direct port=49367
+peers=8
+addr inet 10.71.0.1/24
+addr inet6 fd9d:975f:8a2e:71::1/64
+addr inet6 fe80::384e:e929:5901:a631/64
+namespace cxfilive43
+default via 10.253.224.1 dev cxegn43
+10.30.0.0/24 dev cxfilivewg43 scope link
+10.253.224.0/30 dev cxegn43 proto kernel scope link src 10.253.224.2
+10.253.225.1 dev cxfilivewg43 scope link
+10.253.226.2 dev cxfilivewg43 scope link
+10.253.228.1 dev cxfilivewg43 scope link
+/usr/bin/wg cxfilivewg43 port=49507
+peers=1
+addr inet 10.253.225.2/32
+rules
+0:	from all lookup local
+5210:	from all fwmark 0x80000/0xff0000 lookup main
+5230:	from all fwmark 0x80000/0xff0000 lookup default
+5250:	from all fwmark 0x80000/0xff0000 unreachable
+5270:	from all lookup 52
+32766:	from all lookup main
+32767:	from all lookup default
+0:	from all lookup local
+5210:	from all fwmark 0x80000/0xff0000 lookup main
+5230:	from all fwmark 0x80000/0xff0000 lookup default
+5250:	from all fwmark 0x80000/0xff0000 unreachable
+5270:	from all lookup 52
+32766:	from all lookup main
+nat_count=4
+config_dirs
+/opt/u1host-awg/bin
+/srv/vps-check.git

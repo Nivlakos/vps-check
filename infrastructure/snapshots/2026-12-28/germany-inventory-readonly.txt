@@ -1,0 +1,63 @@
+UTC 2026-12-28T13:08:01Z
+vm1171803.hosted-by.u1host.com
+0
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+6.1.0-45-amd64
+1
+               total        used        free      shared  buff/cache   available
+Mem:             960         386          72           1         650         574
+Swap:           1023          29         994
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2       9.9G  4.7G  4.7G  51% /
+lo               UNKNOWN        127.0.0.1/8
+ens3             UP             144.31.89.80/32
+wg0              UNKNOWN        10.8.0.1/24
+awg0             UNKNOWN        10.9.0.1/24
+fcwan            UNKNOWN        10.214.12.1/30
+2: ens3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP qlen 1000
+    inet6 2a01:ecc0:40:1ac4::2/64 scope global
+       valid_lft forever preferred_lft forever
+default via 100.64.0.1 dev ens3 onlink
+default via 2a01:ecc0:40:1ac4::1 dev ens3 metric 1024 onlink pref medium
+ssh active
+ssh enabled=enabled
+tailscaled active
+tailscaled enabled=enabled
+wg-quick@wg0 active
+wg-quick@wg0 enabled=enabled
+wg-quick@wg-direct inactive
+wg-quick@wg-direct enabled=disabled
+tool=/usr/bin/wg
+vpn=wg0 peers=29
+wg0              UNKNOWN        10.8.0.1/24
+tool=/opt/firstbyte-cascade/wg
+vpn=wg0 peers=29
+wg0              UNKNOWN        10.8.0.1/24
+tool=/usr/bin/awg
+vpn=fcwan peers=1
+fcwan            UNKNOWN        10.214.12.1/30 fe80::8e43:9700:6438:edbd/64
+vpn=awg0 peers=51
+awg0             UNKNOWN        10.9.0.1/24 fe80::e607:616f:e463:1ef4/64
+tool=/opt/firstbyte-cascade/awg
+vpn=fcwan peers=1
+fcwan            UNKNOWN        10.214.12.1/30 fe80::8e43:9700:6438:edbd/64
+vpn=awg0 peers=51
+awg0             UNKNOWN        10.9.0.1/24 fe80::e607:616f:e463:1ef4/64
+dns=2606:4700:4700::1111,8.8.8.8,2001:4860:4860::8888,1.1.1.1
+iptables_input=9
+nft_rules=438
+fail2ban=active
+automation=Mon 2026-12-28 14:08:43 CET 41s left    Mon 2026-12-28 14:07:43 CET 18s ago       awg0-healthcheck.timer          awg0-healthcheck.service
+Mon 2026-12-28 14:08:43 CET 41s left    Mon 2026-12-28 14:07:43 CET 18s ago       firstbyte-cascade-monitor.timer firstbyte-cascade-monitor.service
+Tue 2026-12-29 00:00:00 CET 9h left     Mon 2026-12-28 00:00:03 CET 14h ago       dpkg-db-backup.timer            dpkg-db-backup.service
+config_dirs=/etc/wireguard directory drwx------
+/opt/firstbyte-cascade directory drwx------
+/srv/vps-check.git directory drwx------
+/var/backups directory drwxr-xr-x

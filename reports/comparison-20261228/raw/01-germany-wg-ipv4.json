@@ -1,0 +1,43 @@
+{
+  "site": "germany",
+  "protocol": "wg",
+  "ip_version": 4,
+  "name": "vc01w4",
+  "port": 52211,
+  "start_utc": "2026-12-28T10:14:38Z",
+  "stages": {
+    "prepare": [
+      "6W75EFQY1F3BXixaZjPnNjVx2uLt32yFCDpuZ9nPDG4=",
+      "7jIlG6UJ5l/oCFX/ALJHLP3qUInwLrMiD/2OgEaMj28="
+    ],
+    "activate": [
+      "activated",
+      "activated"
+    ],
+    "ping_initial": [
+      {
+        "error": "100.98.244.0 exit=1  PING 10.77.129.2 (10.77.129.2) 56(84) bytes of data.\n\n--- 10.77.129.2 ping statistics ---\n10 packets transmitted, 0 received, 100% packet loss, time 2866ms"
+      },
+      {
+        "error": "100.89.19.118 exit=1  PING 10.77.129.1 (10.77.129.1) 56(84) bytes of data.\n\n--- 10.77.129.1 ping statistics ---\n10 packets transmitted, 0 received, 100% packet loss, time 2883ms"
+      }
+    ],
+    "handshake_initial": [
+      {
+        "raw": "7jIlG6UJ5l/oCFX/ALJHLP3qUInwLrMiD/2OgEaMj28=\t0\n7jIlG6UJ5l/oCFX/ALJHLP3qUInwLrMiD/2OgEaMj28=\t148\t240",
+        "epoch": 0
+      },
+      {
+        "raw": "6W75EFQY1F3BXixaZjPnNjVx2uLt32yFCDpuZ9nPDG4=\t0\n6W75EFQY1F3BXixaZjPnNjVx2uLt32yFCDpuZ9nPDG4=\t0\t296",
+        "epoch": 0
+      }
+    ],
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ]
+  },
+  "status": "failed",
+  "error": "handshake or ping failed",
+  "end_utc": "2026-12-28T10:14:50Z"
+}

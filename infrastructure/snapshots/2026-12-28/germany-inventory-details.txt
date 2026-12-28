@@ -1,0 +1,44 @@
+UTC 2026-12-28T13:08:01Z
+vm1171803.hosted-by.u1host.com
+global6 ens3: 2a01:ecc0:40:1ac4::2/64
+enabled_units
+fail2ban.service                enabled enabled
+firstbyte-cascade.service       enabled enabled
+ssh.service                     enabled enabled
+tailscaled.service              enabled enabled
+awg0-healthcheck.timer          enabled enabled
+dpkg-db-backup.timer            enabled enabled
+firstbyte-cascade-monitor.timer enabled enabled
+root_vpn
+/usr/bin/wg wg0 port=51820
+peers=29
+addr inet 10.8.0.1/24
+/opt/firstbyte-cascade/wg wg0 port=51820
+peers=29
+addr inet 10.8.0.1/24
+/usr/bin/awg fcwan port=51982
+peers=1
+addr inet 10.214.12.1/30
+addr inet6 fe80::8e43:9700:6438:edbd/64
+/usr/bin/awg awg0 port=51821
+peers=51
+addr inet 10.9.0.1/24
+addr inet6 fe80::e607:616f:e463:1ef4/64
+/opt/firstbyte-cascade/awg fcwan port=51982
+peers=1
+addr inet 10.214.12.1/30
+addr inet6 fe80::8e43:9700:6438:edbd/64
+/opt/firstbyte-cascade/awg awg0 port=51821
+peers=51
+addr inet 10.9.0.1/24
+addr inet6 fe80::e607:616f:e463:1ef4/64
+rules
+0:	from all lookup local
+32766:	from all lookup main
+32767:	from all lookup default
+0:	from all lookup local
+32766:	from all lookup main
+nat_count=6
+config_dirs
+/etc/wireguard/clients
+/srv/vps-check.git

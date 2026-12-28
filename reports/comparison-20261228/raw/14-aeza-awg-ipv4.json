@@ -1,0 +1,50 @@
+{
+  "site": "aeza",
+  "protocol": "awg",
+  "ip_version": 4,
+  "name": "vc14a4",
+  "port": 52224,
+  "start_utc": "2026-12-28T10:29:40Z",
+  "stages": {
+    "binary_stage": "total 3464\n-rwx------ 1 root root  137360 Dec 28 12:29 awg\n-rwx------ 1 root root 3403960 Dec 28 12:29 daemon",
+    "prepare": [
+      "1dmIRGxTZ7zk0hcNzW5k84QocuQt2frUa9a7/VGLfVg=",
+      "x/+dhkOrZdm8ovtpBooHHhOb8GtG0WvuByEKNcnwcCY="
+    ],
+    "activate": [
+      "activated",
+      "activated"
+    ],
+    "ping_initial": [
+      {
+        "error": "100.98.244.0 exit=1  PING 10.77.129.2 (10.77.129.2) 56(84) bytes of data.\n\n--- 10.77.129.2 ping statistics ---\n10 packets transmitted, 0 received, 100% packet loss, time 2891ms"
+      },
+      {
+        "error": "100.86.209.99 exit=1  PING 10.77.129.1 (10.77.129.1) 56(84) bytes of data.\n\n--- 10.77.129.1 ping statistics ---\n10 packets transmitted, 0 received, 100% packet loss, time 2873ms"
+      }
+    ],
+    "handshake_initial": [
+      {
+        "raw": "x/+dhkOrZdm8ovtpBooHHhOb8GtG0WvuByEKNcnwcCY=\t0\nx/+dhkOrZdm8ovtpBooHHhOb8GtG0WvuByEKNcnwcCY=\t444\t893",
+        "epoch": 0
+      },
+      {
+        "raw": "1dmIRGxTZ7zk0hcNzW5k84QocuQt2frUa9a7/VGLfVg=\t0\n1dmIRGxTZ7zk0hcNzW5k84QocuQt2frUa9a7/VGLfVg=\t0\t1304",
+        "epoch": 0
+      }
+    ],
+    "firewall_test_rule": "0        0 ACCEPT     17   --  enp0s3 *       91.217.81.63         185.221.196.20       udp spt:52224 dpt:52224 /* vc14a4 */",
+    "packet_capture": "Started vc14a4-capture.service - /usr/bin/timeout 10 /usr/bin/tcpdump -n -i enp0s3 -c 15 udp and port 52224 and host 91.217.81.63.\ntcpdump: verbose output suppressed, use -v[v]... for full protocol decode\nlistening on enp0s3, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n12:29:54.078065 IP 185.221.196.20.52224 > 91.217.81.63.52224: UDP, length 69\n12:29:54.078082 IP 185.221.196.20.52224 > 91.217.81.63.52224: UDP, length 88\n12:29:54.078085 IP 185.221.196.20.52224 > 91.217.81.63.52224: UDP, length 47\n12:29:54.078088 IP 185.221.196.20.52224 > 91.217.81.63.52224: UDP, length 45\n12:29:54.078092 IP 185.221.196.20.52224 > 91.217.81.63.52224: UDP, length 181\n5 packets captured\n10 packets received by filter\n0 packets dropped by kernel\nvc14a4-capture.service: Main process exited, code=exited, status=124/n/a\nvc14a4-capture.service: Failed with result 'exit-code'.",
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ],
+    "integrity": [
+      "fbcascade (id: 0)\n185.221.196.20 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 \n    cache",
+      "91.217.81.63 via 10.0.0.1 dev enp0s3 src 185.221.196.20 uid 0 \n    cache"
+    ]
+  },
+  "status": "failed",
+  "error": "handshake or ping failed",
+  "end_utc": "2026-12-28T10:30:06Z"
+}

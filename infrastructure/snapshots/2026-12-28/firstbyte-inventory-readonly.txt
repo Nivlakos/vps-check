@@ -1,0 +1,51 @@
+UTC 2026-12-28T13:07:55Z
+vm5057611.firstbyte.club
+0
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.0
+ID=debian
+HOME_URL="https://www.debian.org/"
+6.12.41+deb13-amd64
+1
+               total        used        free      shared  buff/cache   available
+Mem:             715         366         108           1         351         349
+Swap:            767           0         767
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       8.8G  2.1G  6.3G  25% /
+lo               UNKNOWN        127.0.0.1/8
+eth0             UP             91.217.81.63/24
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP qlen 1000
+    inet6 2a0c:5d00:3001::255:206/48 scope global
+       valid_lft forever preferred_lft forever
+default via 91.217.81.1 dev eth0 onlink
+default via 2a0c:5d00:3001::1 dev eth0 metric 1024 onlink pref medium
+fbcascade (id: 0)
+ssh active
+ssh enabled=enabled
+tailscaled active
+tailscaled enabled=enabled
+wg-quick@wg0 inactive
+wg-quick@wg0 enabled=not-found
+wg-quick@wg-direct inactive
+wg-quick@wg-direct enabled=not-found
+tool=/opt/firstbyte-cascade/wg
+tool=/opt/firstbyte-cascade/awg
+vpn=fcawg peers=20
+vpn=fcwan peers=1
+namespace=fbcascade
+lo               UNKNOWN        127.0.0.1/8 ::1/128
+fcwan            UNKNOWN        10.214.12.2/30 fe80::c97e:8f25:9c1b:1f74/64
+fcawg            UNKNOWN        10.214.11.1/24 fe80::60dd:bdff:7977:831e/64
+fcwg             UNKNOWN        10.214.10.1/24
+dns=77.88.8.8,77.88.8.1,2001:4860:4860::8888,2001:4860:4860::8844
+iptables_input=1
+nft_rules=32
+fail2ban=active
+automation=Tue 2026-12-29 00:00:00 IST 5h 22min Mon 2026-12-28 00:00:56 IST       18h ago dpkg-db-backup.timer            dpkg-db-backup.service
+-                                  - Mon 2026-12-28 18:37:55 IST     761ms ago firstbyte-cascade-monitor.timer firstbyte-cascade-monitor.service
+config_dirs=/opt/firstbyte-cascade directory drwx------
+/var/backups directory drwxr-xr-x

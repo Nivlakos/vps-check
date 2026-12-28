@@ -1,0 +1,16 @@
+UTC 2026-12-28T13:08:00Z
+vm1440877.hosted-by.u1host.com
+codex-fi-live43.service enabled=enabled
+cron.service enabled=enabled
+dbus.service enabled=static
+fail2ban.service enabled=enabled
+getty@tty1.service enabled=enabled
+qemu-guest-agent.service enabled=static
+ssh.service enabled=enabled
+systemd-journald.service enabled=static
+systemd-logind.service enabled=static
+systemd-timesyncd.service enabled=enabled
+systemd-udevd.service enabled=static
+tailscaled.service enabled=enabled
+u1host-awg-direct.service enabled=enabled
+user@0.service enabled=static

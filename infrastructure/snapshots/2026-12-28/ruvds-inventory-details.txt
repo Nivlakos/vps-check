@@ -1,0 +1,52 @@
+UTC 2026-12-28T13:07:52Z
+ruvds-lkn93
+global6 tailscale0: fd7a:115c:a1e0::2332:610a/128
+enabled_units
+fail2ban.service                 enabled enabled
+ssh.service                      enabled enabled
+tailscaled.service               enabled enabled
+dpkg-db-backup.timer             enabled enabled
+root_vpn
+/usr/bin/wg wg-in port=51820
+peers=51
+addr inet 10.30.0.1/24
+namespace cxclient43
+default dev cxclwg43 scope link metric 10
+prohibit default metric 32766
+10.253.227.0/30 dev cxlcl43 proto kernel scope link src 10.253.227.2
+/usr/bin/wg cxclwg43 port=34476
+peers=1
+addr inet 10.253.226.2/32
+namespace cxfilive43
+default dev cxfilivewg43 scope link metric 10
+prohibit default metric 32766
+10.30.0.0/24 via 10.253.228.1 dev cxlin43
+10.253.225.2 dev cxfilivewg43 scope link
+10.253.226.2 dev cxentry43 scope link
+10.253.227.0/30 dev cxlru43 proto kernel scope link src 10.253.227.1
+10.253.228.0/30 dev cxlin43 proto kernel scope link src 10.253.228.2
+10.253.228.1 dev cxlin43 scope link
+/usr/bin/wg cxentry43 port=49504
+peers=1
+addr inet 10.253.226.1/32
+/usr/bin/wg cxfilivewg43 port=49506
+peers=1
+addr inet 10.253.225.1/32
+rules
+0:	from all lookup local
+100:	from all iif wg-in lookup 143
+102:	from 10.253.228.1 lookup 143
+5210:	from all fwmark 0x80000/0xff0000 lookup main
+5230:	from all fwmark 0x80000/0xff0000 lookup default
+5250:	from all fwmark 0x80000/0xff0000 unreachable
+5270:	from all lookup 52
+32766:	from all lookup main
+32767:	from all lookup default
+0:	from all lookup local
+5210:	from all fwmark 0x80000/0xff0000 lookup main
+5230:	from all fwmark 0x80000/0xff0000 lookup default
+5250:	from all fwmark 0x80000/0xff0000 unreachable
+5270:	from all lookup 52
+32766:	from all lookup main
+nat_count=4
+config_dirs

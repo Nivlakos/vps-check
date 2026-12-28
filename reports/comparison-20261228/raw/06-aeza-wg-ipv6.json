@@ -1,0 +1,57 @@
+{
+  "site": "aeza",
+  "protocol": "wg",
+  "ip_version": 6,
+  "name": "vc06w6",
+  "port": 52216,
+  "start_utc": "2026-12-28T10:22:36Z",
+  "stages": {
+    "prepare": [
+      "m0CyyTkQL5pWBj4IvV+2k0kT4aJ7DnDBiukDng1bwAw=",
+      "AmcjcCqlvESFkFavqmioOhzkK0fuhb43m3O48qNlPGs="
+    ],
+    "activate": [
+      "activated",
+      "activated"
+    ],
+    "ping_initial": [
+      "PING 10.77.129.2 (10.77.129.2) 56(84) bytes of data.\n64 bytes from 10.77.129.2: icmp_seq=1 ttl=64 time=43.5 ms\n64 bytes from 10.77.129.2: icmp_seq=2 ttl=64 time=42.1 ms\n64 bytes from 10.77.129.2: icmp_seq=3 ttl=64 time=42.1 ms\n64 bytes from 10.77.129.2: icmp_seq=4 ttl=64 time=42.1 ms\n64 bytes from 10.77.129.2: icmp_seq=5 ttl=64 time=42.1 ms\n64 bytes from 10.77.129.2: icmp_seq=6 ttl=64 time=42.1 ms\n\n--- 10.77.129.2 ping statistics ---\n10 packets transmitted, 6 received, 40% packet loss, time 2775ms\nrtt min/avg/max/mdev = 42.065/42.333/43.475/0.510 ms",
+      "PING 10.77.129.1 (10.77.129.1) 56(84) bytes of data.\n64 bytes from 10.77.129.1: icmp_seq=1 ttl=64 time=43.2 ms\n64 bytes from 10.77.129.1: icmp_seq=2 ttl=64 time=42.2 ms\n64 bytes from 10.77.129.1: icmp_seq=3 ttl=64 time=42.1 ms\n64 bytes from 10.77.129.1: icmp_seq=4 ttl=64 time=42.8 ms\n64 bytes from 10.77.129.1: icmp_seq=5 ttl=64 time=43.1 ms\n\n--- 10.77.129.1 ping statistics ---\n10 packets transmitted, 5 received, 50% packet loss, time 2775ms\nrtt min/avg/max/mdev = 42.050/42.641/43.164/0.457 ms"
+    ],
+    "handshake_initial": [
+      {
+        "raw": "AmcjcCqlvESFkFavqmioOhzkK0fuhb43m3O48qNlPGs=\t1798453358\nAmcjcCqlvESFkFavqmioOhzkK0fuhb43m3O48qNlPGs=\t2260\t2832",
+        "epoch": 1798453358
+      },
+      {
+        "raw": "m0CyyTkQL5pWBj4IvV+2k0kT4aJ7DnDBiukDng1bwAw=\t1798453358\nm0CyyTkQL5pWBj4IvV+2k0kT4aJ7DnDBiukDng1bwAw=\t1532\t2260",
+        "epoch": 1798453358
+      }
+    ],
+    "ping_later": [
+      {
+        "error": "100.98.244.0 exit=1  PING 10.77.129.2 (10.77.129.2) 56(84) bytes of data.\n\n--- 10.77.129.2 ping statistics ---\n10 packets transmitted, 0 received, 100% packet loss, time 2882ms"
+      },
+      {
+        "error": "100.86.209.99 exit=1  PING 10.77.129.1 (10.77.129.1) 56(84) bytes of data.\n\n--- 10.77.129.1 ping statistics ---\n10 packets transmitted, 0 received, 100% packet loss, time 2887ms"
+      }
+    ],
+    "handshake_later": [
+      {
+        "raw": "AmcjcCqlvESFkFavqmioOhzkK0fuhb43m3O48qNlPGs=\t1798453358\nAmcjcCqlvESFkFavqmioOhzkK0fuhb43m3O48qNlPGs=\t7320\t7324",
+        "epoch": 1798453358
+      },
+      {
+        "raw": "m0CyyTkQL5pWBj4IvV+2k0kT4aJ7DnDBiukDng1bwAw=\t1798453358\nm0CyyTkQL5pWBj4IvV+2k0kT4aJ7DnDBiukDng1bwAw=\t1532\t7320",
+        "epoch": 1798453358
+      }
+    ],
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ]
+  },
+  "status": "failed",
+  "error": "later tunnel check failed",
+  "end_utc": "2026-12-28T10:24:49Z"
+}

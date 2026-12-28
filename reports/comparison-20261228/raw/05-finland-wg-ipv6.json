@@ -1,0 +1,57 @@
+{
+  "site": "finland",
+  "protocol": "wg",
+  "ip_version": 6,
+  "name": "vc05w6",
+  "port": 52215,
+  "start_utc": "2026-12-28T10:20:24Z",
+  "stages": {
+    "prepare": [
+      "ba4/L6fRR8UYkeq/quj9NjAkIKg9K6qGJnlbTWSI7x4=",
+      "ROsEAWg4F+rzZnIvjBz4qaRXUUt7P/9jGEPP+fU0zwo="
+    ],
+    "activate": [
+      "activated",
+      "activated"
+    ],
+    "ping_initial": [
+      "PING 10.77.129.2 (10.77.129.2) 56(84) bytes of data.\n64 bytes from 10.77.129.2: icmp_seq=1 ttl=64 time=53.3 ms\n64 bytes from 10.77.129.2: icmp_seq=2 ttl=64 time=53.0 ms\n64 bytes from 10.77.129.2: icmp_seq=3 ttl=64 time=56.3 ms\n64 bytes from 10.77.129.2: icmp_seq=4 ttl=64 time=55.1 ms\n64 bytes from 10.77.129.2: icmp_seq=5 ttl=64 time=54.6 ms\n64 bytes from 10.77.129.2: icmp_seq=6 ttl=64 time=54.1 ms\n\n--- 10.77.129.2 ping statistics ---\n10 packets transmitted, 6 received, 40% packet loss, time 2751ms\nrtt min/avg/max/mdev = 53.042/54.406/56.266/1.078 ms",
+      "PING 10.77.129.1 (10.77.129.1) 56(84) bytes of data.\n64 bytes from 10.77.129.1: icmp_seq=1 ttl=64 time=53.4 ms\n64 bytes from 10.77.129.1: icmp_seq=2 ttl=64 time=53.3 ms\n64 bytes from 10.77.129.1: icmp_seq=3 ttl=64 time=54.2 ms\n64 bytes from 10.77.129.1: icmp_seq=4 ttl=64 time=54.7 ms\n64 bytes from 10.77.129.1: icmp_seq=5 ttl=64 time=53.2 ms\n64 bytes from 10.77.129.1: icmp_seq=6 ttl=64 time=53.3 ms\n\n--- 10.77.129.1 ping statistics ---\n10 packets transmitted, 6 received, 40% packet loss, time 2757ms\nrtt min/avg/max/mdev = 53.242/53.678/54.704/0.579 ms"
+    ],
+    "handshake_initial": [
+      {
+        "raw": "ROsEAWg4F+rzZnIvjBz4qaRXUUt7P/9jGEPP+fU0zwo=\t1798453225\nROsEAWg4F+rzZnIvjBz4qaRXUUt7P/9jGEPP+fU0zwo=\t2204\t2740",
+        "epoch": 1798453225
+      },
+      {
+        "raw": "ba4/L6fRR8UYkeq/quj9NjAkIKg9K6qGJnlbTWSI7x4=\t1798453225\nba4/L6fRR8UYkeq/quj9NjAkIKg9K6qGJnlbTWSI7x4=\t1716\t2352",
+        "epoch": 1798453225
+      }
+    ],
+    "ping_later": [
+      {
+        "error": "100.98.244.0 exit=1  PING 10.77.129.2 (10.77.129.2) 56(84) bytes of data.\n\n--- 10.77.129.2 ping statistics ---\n10 packets transmitted, 0 received, 100% packet loss, time 2875ms"
+      },
+      {
+        "error": "100.80.194.117 exit=1  PING 10.77.129.1 (10.77.129.1) 56(84) bytes of data.\n\n--- 10.77.129.1 ping statistics ---\n10 packets transmitted, 0 received, 100% packet loss, time 2865ms"
+      }
+    ],
+    "handshake_later": [
+      {
+        "raw": "ROsEAWg4F+rzZnIvjBz4qaRXUUt7P/9jGEPP+fU0zwo=\t1798453225\nROsEAWg4F+rzZnIvjBz4qaRXUUt7P/9jGEPP+fU0zwo=\t7116\t8108",
+        "epoch": 1798453225
+      },
+      {
+        "raw": "ba4/L6fRR8UYkeq/quj9NjAkIKg9K6qGJnlbTWSI7x4=\t1798453225\nba4/L6fRR8UYkeq/quj9NjAkIKg9K6qGJnlbTWSI7x4=\t1716\t7264",
+        "epoch": 1798453225
+      }
+    ],
+    "cleanup": [
+      "cleaned",
+      "cleaned"
+    ]
+  },
+  "status": "failed",
+  "error": "later tunnel check failed",
+  "end_utc": "2026-12-28T10:22:36Z"
+}

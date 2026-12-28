@@ -1,0 +1,57 @@
+UTC 2026-12-28T13:07:52Z
+ruvds-lkn93
+0
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+6.1.0-52-amd64
+1
+               total        used        free      shared  buff/cache   available
+Mem:             439         168          18           7         272         271
+Swap:           1023          29         994
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       9.7G  4.2G  5.1G  46% /
+lo               UNKNOWN        127.0.0.1/8
+eth0             UP             194.87.239.48/22
+wg-in            UNKNOWN        10.30.0.1/24
+tailscale0       UNKNOWN        100.73.97.9/32
+cxlroot43@if4    UP             10.253.228.1/30
+11: tailscale0: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1280 state UNKNOWN qlen 500
+    inet6 fd7a:115c:a1e0::2332:610a/128 scope global
+       valid_lft forever preferred_lft forever
+default via 194.87.236.1 dev eth0
+cxclient43
+cxfilive43 (id: 0)
+ssh active
+ssh enabled=enabled
+tailscaled active
+tailscaled enabled=enabled
+wg-quick@wg0 inactive
+wg-quick@wg0 enabled=disabled
+wg-quick@wg-direct inactive
+wg-quick@wg-direct enabled=disabled
+tool=/usr/bin/wg
+vpn=wg-in peers=51
+wg-in            UNKNOWN        10.30.0.1/24
+namespace=cxclient43
+lo               UNKNOWN        127.0.0.1/8 ::1/128
+cxlcl43@if2      UP             10.253.227.2/30 fe80::4c4a:aaff:fe56:c26d/64
+cxclwg43         UNKNOWN        10.253.226.2/32
+namespace=cxfilive43
+lo               UNKNOWN        127.0.0.1/8 ::1/128
+cxlru43@if2      UP             10.253.227.1/30 fe80::149b:2cff:febd:6628/64
+cxentry43        UNKNOWN        10.253.226.1/32
+cxlin43@if44     UP             10.253.228.2/30 fe80::90b0:11ff:fe05:ba6b/64
+cxfilivewg43     UNKNOWN        10.253.225.1/32
+dns=8.8.8.8,9.9.9.9
+iptables_input=1
+nft_rules=63
+fail2ban=active
+automation=Tue 2026-12-29 00:00:00 MSK 7h left       Mon 2026-12-28 00:00:00 MSK 16h ago       dpkg-db-backup.timer             dpkg-db-backup.service
+config_dirs=/etc/wireguard directory drwx------
+/var/backups directory drwxr-xr-x

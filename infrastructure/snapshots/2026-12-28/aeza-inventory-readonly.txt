@@ -1,0 +1,47 @@
+UTC 2026-12-28T13:08:04Z
+raw-plum.ptr.network
+0
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+6.1.0-44-amd64
+1
+               total        used        free      shared  buff/cache   available
+Mem:            1967         276         837           1        1004        1690
+Swap:              0           0           0
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2        30G  4.3G   25G  15% /
+lo               UNKNOWN        127.0.0.1/8
+enp0s3           UP             185.221.196.20/32
+wg0              UNKNOWN        10.8.0.1/24
+wg-rus           UNKNOWN        10.20.0.1/30
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP qlen 1000
+    inet6 2a0b:4140:364a::2/48 scope global
+       valid_lft forever preferred_lft forever
+default via 10.0.0.1 dev enp0s3 onlink
+default via 2a0b:4140:364a::1 dev enp0s3 metric 1024 onlink pref medium
+ssh active
+ssh enabled=enabled
+tailscaled active
+tailscaled enabled=enabled
+wg-quick@wg0 active
+wg-quick@wg0 enabled=enabled
+wg-quick@wg-direct inactive
+wg-quick@wg-direct enabled=disabled
+tool=/usr/bin/wg
+vpn=wg0 peers=18
+wg0              UNKNOWN        10.8.0.1/24
+vpn=wg-rus peers=1
+wg-rus           UNKNOWN        10.20.0.1/30
+dns=8.8.8.8,1.1.1.1
+iptables_input=8
+nft_rules=410
+fail2ban=active
+automation=Tue 2026-12-29 00:00:00 EET 8h left     Mon 2026-12-28 00:00:17 EET 15h ago       dpkg-db-backup.timer         dpkg-db-backup.service
+config_dirs=/etc/wireguard directory drwx------
+/var/backups directory drwxr-xr-x
