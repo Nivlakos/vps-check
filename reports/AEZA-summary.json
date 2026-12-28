@@ -1,0 +1,1359 @@
+{
+  "A1": {
+    "start": 1798405011,
+    "elapsed": 945.01,
+    "handshakes": [
+      1798405011,
+      1798405131,
+      1798405251,
+      1798405371,
+      1798405491,
+      1798405611,
+      1798405732,
+      1798405852
+    ],
+    "gate": [
+      [
+        1798405926.025,
+        "gate",
+        true,
+        913,
+        8
+      ]
+    ],
+    "ping": {
+      "sent_min": 914,
+      "rx": 913,
+      "loss": 0.109,
+      "rtt": [
+        44.7,
+        46.134,
+        134.0,
+        3.212
+      ]
+    },
+    "icmp": {
+      "sent_min": 185,
+      "rx": 185,
+      "loss": 0.0,
+      "rtt": [
+        43.9,
+        44.755,
+        51.1,
+        1.456
+      ]
+    },
+    "mtu": [
+      ", 2 received, 0%",
+      ", 2 received, 0%",
+      ", 2 received, 0%"
+    ],
+    "speed": [
+      [
+        1798405934.978,
+        "speed",
+        false,
+        60000000,
+        5.202632582047954,
+        92.261,
+        0
+      ],
+      [
+        1798405947.962,
+        "speed",
+        true,
+        60000000,
+        5.274674789048731,
+        91.001,
+        12
+      ]
+    ],
+    "load": [
+      [
+        33.77,
+        0.0,
+        1662.12
+      ],
+      [
+        28.33,
+        0.0,
+        1658.25
+      ]
+    ],
+    "idle": [
+      0.57,
+      0.0,
+      1662.47
+    ],
+    "abort": [],
+    "routes": [
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 126sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 156sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 186sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 216sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 246sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 276sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 279sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 306sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 309sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 336sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 339sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 366sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 369sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 36sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 396sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 399sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 426sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 429sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 456sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 459sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 486sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 489sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 516sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 519sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 546sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 549sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 576sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 579sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 66sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 6sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 96sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 pref medium"
+    ],
+    "udp": {
+      "udpTx": {
+        "64": 91,
+        "1400": 90,
+        "1408": 90,
+        "1428": 2
+      },
+      "udpRx": {
+        "64": 91,
+        "1400": 90,
+        "1408": 90
+      },
+      "udpErr": {
+        "1452": 90,
+        "1428": 88
+      }
+    },
+    "packets": {
+      "40373": [
+        264,
+        -8.88,
+        915.75
+      ],
+      "40374": [
+        265,
+        -6.77,
+        915.75
+      ],
+      "40371": [
+        1870,
+        0.04,
+        944.43
+      ],
+      "40372": [
+        1853,
+        0.04,
+        944.38
+      ]
+    },
+    "last": [
+      1798405956.006,
+      "sample",
+      945,
+      1798405852,
+      [
+        0.2,
+        0.0,
+        1657
+      ],
+      [
+        "65547712",
+        "64971912"
+      ]
+    ]
+  },
+  "A2": {
+    "start": 1798405986,
+    "elapsed": 945.01,
+    "handshakes": [
+      1798405986,
+      1798406106,
+      1798406226,
+      1798406346,
+      1798406466,
+      1798406586,
+      1798406707,
+      1798406827
+    ],
+    "gate": [
+      [
+        1798406901.02,
+        "gate",
+        true,
+        914,
+        8
+      ]
+    ],
+    "ping": {
+      "sent_min": 914,
+      "rx": 914,
+      "loss": 0.0,
+      "rtt": [
+        21.7,
+        27.14,
+        129.0,
+        18.036
+      ]
+    },
+    "icmp": {
+      "sent_min": 180,
+      "rx": 0,
+      "loss": 100.0,
+      "rtt": []
+    },
+    "mtu": [
+      ", 2 received, 0%",
+      ", 2 received, 0%",
+      ", 2 received, 0%"
+    ],
+    "speed": [
+      [
+        1798406909.804,
+        "speed",
+        false,
+        60000000,
+        5.080996345030144,
+        94.47,
+        0
+      ],
+      [
+        1798406922.832,
+        "speed",
+        true,
+        60000000,
+        5.1730951750651,
+        92.788,
+        106
+      ]
+    ],
+    "load": [
+      [
+        31.04,
+        0.0,
+        1658
+      ],
+      [
+        33.0,
+        0.0,
+        1657.88
+      ]
+    ],
+    "idle": [
+      0.54,
+      0.0,
+      1657.67
+    ],
+    "abort": [],
+    "routes": [
+      "91.217.81.63 via 10.0.0.1 dev enp0s3 src 185.221.196.20 uid 0 "
+    ],
+    "udp": {
+      "udpTx": {
+        "64": 91,
+        "1400": 91,
+        "1408": 91,
+        "1428": 91,
+        "1452": 2
+      },
+      "udpRx": {},
+      "udpErr": {
+        "1452": 88
+      }
+    },
+    "packets": {
+      "40374": [
+        354,
+        -6.84,
+        916.45
+      ],
+      "40371": [
+        1854,
+        0.02,
+        944.4
+      ],
+      "40372": [
+        1853,
+        0.03,
+        944.38
+      ]
+    },
+    "last": [
+      1798406931.008,
+      "sample",
+      945,
+      1798406827,
+      [
+        0.2,
+        0.0,
+        1657
+      ],
+      [
+        "65516384",
+        "65239112"
+      ]
+    ]
+  },
+  "A3": {
+    "start": 1798406961,
+    "elapsed": 915.01,
+    "handshakes": [
+      1798406961
+    ],
+    "gate": [
+      [
+        1798407876.007,
+        "gate",
+        false,
+        5,
+        1
+      ]
+    ],
+    "ping": {
+      "sent_min": 893,
+      "rx": 5,
+      "loss": 99.44,
+      "rtt": [
+        42.3,
+        42.54,
+        43.3,
+        0.383
+      ]
+    },
+    "icmp": {
+      "sent_min": 185,
+      "rx": 185,
+      "loss": 0.0,
+      "rtt": [
+        44.0,
+        44.428,
+        48.8,
+        0.547
+      ]
+    },
+    "mtu": [
+      ", 0 received, 10",
+      ", 0 received, 10",
+      ", 0 received, 10"
+    ],
+    "speed": [],
+    "load": [
+      [],
+      []
+    ],
+    "idle": [
+      0.44,
+      0.0,
+      1657
+    ],
+    "abort": [],
+    "routes": [
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 126sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 156sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 186sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 216sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 246sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 276sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 306sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 309sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 336sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 339sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 366sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 369sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 36sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 396sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 399sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 426sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 429sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 456sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 459sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 486sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 489sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 516sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 519sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 546sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 549sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 576sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 579sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 66sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 6sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 96sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 pref medium"
+    ],
+    "udp": {
+      "udpTx": {
+        "64": 88,
+        "1400": 88,
+        "1408": 87,
+        "1428": 2
+      },
+      "udpRx": {
+        "64": 88,
+        "1400": 88,
+        "1408": 87
+      },
+      "udpErr": {
+        "1452": 87,
+        "1428": 85
+      }
+    },
+    "packets": {
+      "40373": [
+        263,
+        -8.89,
+        913.63
+      ],
+      "40374": [
+        264,
+        -6.79,
+        913.59
+      ],
+      "40371": [
+        14,
+        0.04,
+        6.05
+      ],
+      "40372": [
+        359,
+        0.04,
+        911.22
+      ]
+    },
+    "last": [
+      1798407876.006,
+      "sample",
+      915,
+      1798406961,
+      [
+        0.2,
+        0.0,
+        1657
+      ],
+      [
+        "1716",
+        "51924"
+      ]
+    ]
+  },
+  "A4": {
+    "start": 1798407936,
+    "elapsed": 945.01,
+    "handshakes": [
+      1798407936,
+      1798408056,
+      1798408176,
+      1798408296,
+      1798408416,
+      1798408536,
+      1798408657,
+      1798408777
+    ],
+    "gate": [
+      [
+        1798408851.037,
+        "gate",
+        true,
+        912,
+        8
+      ]
+    ],
+    "ping": {
+      "sent_min": 914,
+      "rx": 912,
+      "loss": 0.219,
+      "rtt": [
+        21.6,
+        22.314,
+        28.3,
+        0.777
+      ]
+    },
+    "icmp": {
+      "sent_min": 180,
+      "rx": 0,
+      "loss": 100.0,
+      "rtt": []
+    },
+    "mtu": [
+      ", 2 received, 0%",
+      ", 2 received, 0%",
+      ", 2 received, 0%"
+    ],
+    "speed": [
+      [
+        1798408859.87,
+        "speed",
+        false,
+        60000000,
+        5.101138647180051,
+        94.097,
+        0
+      ],
+      [
+        1798408872.794,
+        "speed",
+        true,
+        60000000,
+        5.129322433145717,
+        93.58,
+        11
+      ]
+    ],
+    "load": [
+      [
+        24.5,
+        0.0,
+        1657.25
+      ],
+      [
+        12.66,
+        0.0,
+        1657
+      ]
+    ],
+    "idle": [
+      0.54,
+      0.0,
+      1657.03
+    ],
+    "abort": [],
+    "routes": [
+      "91.217.81.63 via 10.0.0.1 dev enp0s3 src 185.221.196.20 uid 0 "
+    ],
+    "udp": {
+      "udpTx": {
+        "64": 91,
+        "1400": 91,
+        "1408": 91,
+        "1428": 91,
+        "1452": 2
+      },
+      "udpRx": {},
+      "udpErr": {
+        "1452": 88
+      }
+    },
+    "packets": {
+      "40374": [
+        354,
+        -6.84,
+        916.41
+      ],
+      "40371": [
+        1860,
+        0.03,
+        944.42
+      ],
+      "40372": [
+        1853,
+        0.03,
+        944.4
+      ]
+    },
+    "last": [
+      1798408881.009,
+      "sample",
+      945,
+      1798408777,
+      [
+        0.6,
+        0.0,
+        1657
+      ],
+      [
+        "65984400",
+        "65679264"
+      ]
+    ]
+  },
+  "Ainitial": {
+    "start": 1798403876,
+    "elapsed": 915.01,
+    "handshakes": [
+      1798403876,
+      1798403996,
+      1798404116,
+      1798404236,
+      1798404356,
+      1798404476,
+      1798404597,
+      1798404717
+    ],
+    "gate": [],
+    "ping": {
+      "sent_min": 914,
+      "rx": 911,
+      "loss": 0.328,
+      "rtt": [
+        42.7,
+        46.069,
+        128.0,
+        3.049
+      ]
+    },
+    "icmp": {
+      "sent_min": 185,
+      "rx": 185,
+      "loss": 0.0,
+      "rtt": [
+        43.9,
+        44.543,
+        50.0,
+        0.887
+      ]
+    },
+    "mtu": [
+      ", 2 received, 0%",
+      ", 2 received, 0%",
+      ", 2 received, 0%"
+    ],
+    "speed": [],
+    "load": [
+      [],
+      []
+    ],
+    "idle": [
+      0.66,
+      0.0,
+      1664.03
+    ],
+    "abort": [],
+    "routes": [
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 128sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 158sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 161sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 188sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 191sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 218sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 221sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 248sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 251sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 278sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 281sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 308sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 311sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 338sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 341sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 368sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 371sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 38sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 398sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 401sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 428sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 431sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 458sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 461sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 491sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 521sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 551sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 581sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 68sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 8sec mtu 1456 pref medium",
+      "2a0c:5d00:3001::255:206 from :: via 2a0b:4140:364a::1 dev enp0s3 src 2a0b:4140:364a::2 metric 1024 expires 98sec mtu 1456 pref medium"
+    ],
+    "udp": {
+      "udpTx": {
+        "64": 88,
+        "1400": 88,
+        "1408": 87,
+        "1428": 1
+      },
+      "udpRx": {
+        "1400": 88,
+        "1408": 87,
+        "64": 87
+      },
+      "udpErr": {
+        "1428": 86,
+        "1452": 87
+      }
+    },
+    "packets": {
+      "40374": [
+        263,
+        -6.72,
+        913.84
+      ],
+      "40373": [
+        262,
+        -6.67,
+        913.84
+      ],
+      "40371": [
+        1876,
+        0.04,
+        914.4
+      ],
+      "40372": [
+        1846,
+        0.04,
+        914.35
+      ]
+    },
+    "last": [
+      1798404791.006,
+      "sample",
+      915,
+      1798404717,
+      [
+        0.8,
+        0.0,
+        1662
+      ],
+      [
+        "251488",
+        "251560"
+      ]
+    ]
+  },
+  "F1": {
+    "start": 1798405011,
+    "elapsed": 945.01,
+    "handshakes": [
+      1798405011,
+      1798405131,
+      1798405251,
+      1798405371,
+      1798405491,
+      1798405611,
+      1798405732,
+      1798405852
+    ],
+    "gate": [
+      [
+        1798405926.023,
+        "gate",
+        true,
+        912,
+        8
+      ]
+    ],
+    "ping": {
+      "sent_min": 914,
+      "rx": 912,
+      "loss": 0.219,
+      "rtt": [
+        44.8,
+        46.072,
+        88.5,
+        1.954
+      ]
+    },
+    "icmp": {
+      "sent_min": 185,
+      "rx": 185,
+      "loss": 0.0,
+      "rtt": [
+        44.7,
+        45.626,
+        53.8,
+        1.537
+      ]
+    },
+    "mtu": [
+      ", 2 received, 0%",
+      ", 2 received, 0%",
+      ", 2 received, 0%"
+    ],
+    "speed": [
+      [
+        1798405934.985,
+        "speed",
+        true,
+        60000000,
+        5.253668438992463,
+        91.365,
+        4
+      ],
+      [
+        1798405947.923,
+        "speed",
+        false,
+        60000000,
+        5.228270697989501,
+        91.809,
+        0
+      ]
+    ],
+    "load": [
+      [
+        31.13,
+        0.0,
+        327
+      ],
+      [
+        60.98,
+        0.0,
+        329.75
+      ]
+    ],
+    "idle": [
+      3.02,
+      0.02,
+      326.35
+    ],
+    "abort": [],
+    "routes": [
+      "2a0b:4140:364a::2 from :: via 2a0c:5d00:3001::1 dev eth0 src 2a0c:5d00:3001::255:206 metric 1024 pref medium"
+    ],
+    "udp": {
+      "udpTx": {
+        "64": 91,
+        "1400": 90,
+        "1408": 90,
+        "1428": 90,
+        "1452": 90
+      },
+      "udpRx": {
+        "1400": 90,
+        "1408": 90,
+        "64": 90
+      },
+      "udpErr": {}
+    },
+    "packets": {
+      "40373": [
+        437,
+        -6.81,
+        915.71
+      ],
+      "40374": [
+        263,
+        -6.77,
+        915.75
+      ],
+      "40371": [
+        1893,
+        0.0,
+        944.39
+      ],
+      "40372": [
+        1849,
+        0.05,
+        944.39
+      ]
+    },
+    "last": [
+      1798405956.006,
+      "sample",
+      945,
+      1798405852,
+      [
+        18.46,
+        0.0,
+        338
+      ],
+      [
+        "64954560",
+        "65556040"
+      ]
+    ]
+  },
+  "F2": {
+    "start": 1798405986,
+    "elapsed": 945.01,
+    "handshakes": [
+      1798405986,
+      1798406106,
+      1798406226,
+      1798406346,
+      1798406466,
+      1798406586,
+      1798406707,
+      1798406827
+    ],
+    "gate": [
+      [
+        1798406901.029,
+        "gate",
+        true,
+        912,
+        8
+      ]
+    ],
+    "ping": {
+      "sent_min": 914,
+      "rx": 912,
+      "loss": 0.219,
+      "rtt": [
+        21.8,
+        27.174,
+        133.0,
+        17.936
+      ]
+    },
+    "icmp": {
+      "sent_min": 180,
+      "rx": 0,
+      "loss": 100.0,
+      "rtt": []
+    },
+    "mtu": [
+      ", 2 received, 0%",
+      ", 2 received, 0%",
+      ", 2 received, 0%"
+    ],
+    "speed": [
+      [
+        1798406909.807,
+        "speed",
+        true,
+        60000000,
+        5.104927378997672,
+        94.027,
+        11
+      ],
+      [
+        1798406922.808,
+        "speed",
+        false,
+        60000000,
+        5.145893208042253,
+        93.278,
+        0
+      ]
+    ],
+    "load": [
+      [
+        24.73,
+        0.18,
+        329.25
+      ],
+      [
+        60.36,
+        0.0,
+        327.75
+      ]
+    ],
+    "idle": [
+      3.16,
+      0.02,
+      326.86
+    ],
+    "abort": [],
+    "routes": [
+      "185.221.196.20 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 "
+    ],
+    "udp": {
+      "udpTx": {
+        "64": 91,
+        "1400": 91,
+        "1408": 91,
+        "1428": 91,
+        "1452": 90
+      },
+      "udpRx": {
+        "1400": 91,
+        "1408": 91,
+        "1428": 90,
+        "64": 90
+      },
+      "udpErr": {}
+    },
+    "packets": {
+      "40374": [
+        351,
+        -6.84,
+        916.45
+      ],
+      "40373": [
+        440,
+        -6.83,
+        916.45
+      ],
+      "40371": [
+        1894,
+        0.0,
+        944.38
+      ],
+      "40372": [
+        1848,
+        0.03,
+        944.38
+      ]
+    },
+    "last": [
+      1798406931.005,
+      "sample",
+      945,
+      1798406827,
+      [
+        1.81,
+        0.0,
+        334
+      ],
+      [
+        "65090464",
+        "65534359"
+      ]
+    ]
+  },
+  "F3": {
+    "start": 1798406961,
+    "elapsed": 915.01,
+    "handshakes": [
+      1798406961
+    ],
+    "gate": [
+      [
+        1798407876.009,
+        "gate",
+        false,
+        7,
+        1
+      ]
+    ],
+    "ping": {
+      "sent_min": 893,
+      "rx": 7,
+      "loss": 99.216,
+      "rtt": [
+        42.4,
+        48.457,
+        83.6,
+        14.349
+      ]
+    },
+    "icmp": {
+      "sent_min": 185,
+      "rx": 185,
+      "loss": 0.0,
+      "rtt": [
+        44.8,
+        45.166,
+        47.6,
+        0.389
+      ]
+    },
+    "mtu": [
+      ", 0 received, 10",
+      ", 0 received, 10",
+      ", 0 received, 10"
+    ],
+    "speed": [],
+    "load": [
+      [],
+      []
+    ],
+    "idle": [
+      1.38,
+      0.15,
+      342.94
+    ],
+    "abort": [],
+    "routes": [
+      "2a0b:4140:364a::2 from :: via 2a0c:5d00:3001::1 dev eth0 src 2a0c:5d00:3001::255:206 metric 1024 pref medium"
+    ],
+    "udp": {
+      "udpTx": {
+        "64": 88,
+        "1400": 88,
+        "1408": 87,
+        "1428": 87,
+        "1452": 87
+      },
+      "udpRx": {
+        "1400": 88,
+        "1408": 87,
+        "64": 87
+      },
+      "udpErr": {}
+    },
+    "packets": {
+      "40373": [
+        436,
+        -6.83,
+        913.6
+      ],
+      "40374": [
+        262,
+        -6.78,
+        913.6
+      ],
+      "40371": [
+        679,
+        0.0,
+        911.23
+      ],
+      "40372": [
+        359,
+        0.05,
+        911.23
+      ]
+    },
+    "last": [
+      1798407876.007,
+      "sample",
+      915,
+      1798406961,
+      [
+        1.21,
+        0.0,
+        350
+      ],
+      [
+        "51924",
+        "88588"
+      ]
+    ]
+  },
+  "F4": {
+    "start": 1798407936,
+    "elapsed": 945.01,
+    "handshakes": [
+      1798407936,
+      1798408056,
+      1798408176,
+      1798408296,
+      1798408416,
+      1798408536,
+      1798408657,
+      1798408777
+    ],
+    "gate": [
+      [
+        1798408851.029,
+        "gate",
+        true,
+        913,
+        8
+      ]
+    ],
+    "ping": {
+      "sent_min": 914,
+      "rx": 913,
+      "loss": 0.109,
+      "rtt": [
+        21.5,
+        22.2,
+        36.9,
+        0.935
+      ]
+    },
+    "icmp": {
+      "sent_min": 180,
+      "rx": 0,
+      "loss": 100.0,
+      "rtt": []
+    },
+    "mtu": [
+      ", 2 received, 0%",
+      ", 2 received, 0%",
+      ", 2 received, 0%"
+    ],
+    "speed": [
+      [
+        1798408859.871,
+        "speed",
+        true,
+        60000000,
+        5.123425350000616,
+        93.687,
+        43
+      ],
+      [
+        1798408872.774,
+        "speed",
+        false,
+        60000000,
+        5.10680400201818,
+        93.992,
+        0
+      ]
+    ],
+    "load": [
+      [
+        20.87,
+        0.34,
+        352.25
+      ],
+      [
+        40.73,
+        0.15,
+        353.12
+      ]
+    ],
+    "idle": [
+      1.11,
+      0.02,
+      347.75
+    ],
+    "abort": [],
+    "routes": [
+      "185.221.196.20 via 91.217.81.1 dev eth0 src 91.217.81.63 uid 0 "
+    ],
+    "udp": {
+      "udpTx": {
+        "64": 91,
+        "1400": 91,
+        "1408": 91,
+        "1428": 91,
+        "1452": 90
+      },
+      "udpRx": {
+        "1400": 91,
+        "1408": 91,
+        "1428": 91,
+        "64": 90
+      },
+      "udpErr": {}
+    },
+    "packets": {
+      "40374": [
+        352,
+        -6.84,
+        916.42
+      ],
+      "40373": [
+        440,
+        -6.84,
+        916.42
+      ],
+      "40371": [
+        1861,
+        0.0,
+        944.4
+      ],
+      "40372": [
+        1852,
+        0.03,
+        944.4
+      ]
+    },
+    "last": [
+      1798408881.008,
+      "sample",
+      945,
+      1798408777,
+      [
+        0.4,
+        0.0,
+        359
+      ],
+      [
+        "65661424",
+        "66045728"
+      ]
+    ]
+  },
+  "Finitial": {
+    "start": 1798403876,
+    "elapsed": 915.01,
+    "handshakes": [
+      1798403876,
+      1798403996,
+      1798404116,
+      1798404236,
+      1798404356,
+      1798404476,
+      1798404597,
+      1798404717
+    ],
+    "gate": [],
+    "ping": {
+      "sent_min": 914,
+      "rx": 912,
+      "loss": 0.219,
+      "rtt": [
+        42.8,
+        46.023,
+        86.6,
+        1.97
+      ]
+    },
+    "icmp": {
+      "sent_min": 185,
+      "rx": 185,
+      "loss": 0.0,
+      "rtt": [
+        41.9,
+        45.321,
+        52.6,
+        1.147
+      ]
+    },
+    "mtu": [
+      ", 2 received, 0%",
+      ", 2 received, 0%",
+      ", 2 received, 0%"
+    ],
+    "speed": [],
+    "load": [
+      [],
+      []
+    ],
+    "idle": [
+      3.48,
+      0.01,
+      332.7
+    ],
+    "abort": [],
+    "routes": [
+      "2a0b:4140:364a::2 from :: via 2a0c:5d00:3001::1 dev eth0 src 2a0c:5d00:3001::255:206 metric 1024 pref medium"
+    ],
+    "udp": {
+      "udpTx": {
+        "64": 88,
+        "1400": 88,
+        "1408": 87,
+        "1428": 87,
+        "1452": 87
+      },
+      "udpRx": {
+        "64": 88,
+        "1400": 88,
+        "1408": 87
+      },
+      "udpErr": {}
+    },
+    "packets": {
+      "40374": [
+        263,
+        -8.81,
+        913.84
+      ],
+      "40373": [
+        436,
+        -6.71,
+        913.8
+      ],
+      "40371": [
+        1888,
+        0.0,
+        914.36
+      ],
+      "40372": [
+        1837,
+        0.05,
+        914.36
+      ]
+    },
+    "last": [
+      1798404791.007,
+      "sample",
+      915,
+      1798404717,
+      [
+        3.23,
+        0.0,
+        333
+      ],
+      [
+        "251168",
+        "254593"
+      ]
+    ]
+  }
+}
