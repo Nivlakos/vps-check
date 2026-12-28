@@ -1,0 +1,29 @@
+{
+  "date_utc": "2026-12-28",
+  "route": "FirstByte 91.217.81.63 -> U1HOST Finland 2.27.47.99",
+  "target_mbps": 85,
+  "planned_passes_per_direction": 2,
+  "planned_pass_seconds": 15,
+  "wireguard_ipv4": {
+    "handshake_epoch_firstbyte": 0,
+    "handshake_epoch_finland": 0,
+    "capture_on_finland": "only 2.27.47.99:52137 -> 91.217.81.63:52137 UDP observed during 8 seconds",
+    "tcp_started": false
+  },
+  "amneziawg_ipv4": {
+    "handshake_epoch_firstbyte": 0,
+    "handshake_epoch_finland": 0,
+    "capture_on_finland": "only 2.27.47.99:52137 -> 91.217.81.63:52137 UDP observed during 8 seconds",
+    "tcp_started": false
+  },
+  "cleanup": {
+    "firstbyte": "vct24w4 namespace, keys, listener, daemon and timer removed; fbcascade remains",
+    "finland": "vct24w4 namespace, keys, listener, daemon and timer removed; cxfilive43 remains"
+  },
+  "resources_after_cleanup": {
+    "firstbyte_available_ram_mib": 353,
+    "firstbyte_load_average": [0.05, 0.12, 0.09],
+    "finland_available_ram_mib": 649,
+    "finland_load_average": [0.05, 0.05, 0.0]
+  }
+}
