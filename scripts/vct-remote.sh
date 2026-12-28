@@ -1,6 +1,6 @@
 #!/bin/bash
 set -euo pipefail
-op=$1; name=$2; proto=$3; family=$4; side=$5; localpub=$6; remotepub=$7; dev=$8; port=$9; peer=${10:-}; peerport=${11:-$port}
+op=$1; name=$2; proto=$3; family=$4; side=$5; localpub=$6; remotepub=$7; dev=$8; port=$9; peer=${10:-}; peerport=${11:-$port}; subnet=${12:-129}
 R=/run/$name; ns=$name; vdev=$name
 if [ "$proto" = wg ]; then W=$(command -v wg || printf /opt/firstbyte-cascade/wg); else
   for x in /opt/u1host-awg/bin/awg /opt/firstbyte-cascade/awg /usr/bin/awg "/opt/vct-$name/awg"; do if [ -x "$x" ]; then W=$x; break; fi; done
@@ -32,7 +32,7 @@ CLEAN
   cat "$R.pub"
 elif [ "$op" = activate ]; then
   test -s "$R.key"; test -n "$peer"
-  if [ "$side" = F ]; then addr=10.77.129.1/30; allowed=10.77.129.2/32; else addr=10.77.129.2/30; allowed=10.77.129.1/32; fi
+  if [ "$side" = F ]; then addr=10.77.$subnet.1/30; allowed=10.77.$subnet.2/32; else addr=10.77.$subnet.2/30; allowed=10.77.$subnet.1/32; fi
   if [ "$family" = 6 ]; then endpoint="[$remotepub]:$peerport"; else endpoint="$remotepub:$peerport"; fi
   ip netns add "$ns"
   if [ "$proto" = wg ]; then ip link add "$vdev" type wireguard; else
