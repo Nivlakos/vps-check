@@ -1,9 +1,7 @@
 # Статус
 
-- 2026-12-28: RuVDS key `100.73.97.9` owner-provided, key SHA256 `sCK7wbZYojl325oQYVOa6/rIZTIlkj8+qGgI+/AFb5E` locally verified; strict SSH root succeeded.
-- RuVDS live: `ruvds-lkn93`, `wg-in`, `cxlroot43`, netns `cxfilive43`, public IPv4 194.87.239.48; `cxlroot43@if4` veth peer in `cxfilive43`. Finland `cxeg43@if2` links to same named namespace; namespace hosts `cxfilivewg43`. Cascade relationship is corroborated by owner statement and live veth/netns details.
-- U1HOST Finland `wg-direct` live 8 peers; `/opt/u1host-awg/bin/awg` reports `awg-direct` 8 peers. No config changed.
-- UFO SSH timed out during banner exchange; skipped.
-- Diagnostic library added. Python/shell syntax checks passed.
-- Bootstrap instructions and env values prepared; published startup attachment is not available in observed API schema. Owner may add provided files to task attachments if UI supports it; run after Runtime/Tailscale/proxy ready.
-- Bare repo heads currently need sync after this update; current local work proceeds to ordinary commit/push and bundle creation.
+- 2026-12-28: пять доступных VPS инвентаризированы через строгий SSH. RuVDS проверен с ключом, ранее предоставленным и подтверждённым владельцем. UFO по указанию владельца пропущен после ранее наблюдавшегося тайм-аута баннера.
+- 2026-12-28: завершены 12 сочетаний FirstByte ↔ U1HOST Finland/Germany/AEZA по WG/AWG поверх IPv4/IPv6, а также короткие повторы для проверки ошибок подготовки, выбора IPv4 UDP-порта и неоднозначных измерений. Полная таблица и оговорки — `reports/comparison-20261228/REPORT.md`.
+- 2026-12-28 13:06 UTC: тестовые объекты отсутствуют, рабочие VPN, административный SSH, публичные маршруты и исходный нормализованный IPv4 firewall AEZA подтверждены после испытаний. Постоянные каскады не менялись.
+- Основной `/srv/vps-check.git` на U1HOST Finland и резервный на U1HOST Germany синхронизированы; актуальный идентификатор коммита указан в истории Git. Проверено чистое клонирование основного репозитория и Git bundle.
+- Настройка автоматического восстановления контекста новых агентов отложена по текущему заданию.
